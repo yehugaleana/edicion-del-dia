@@ -3,76 +3,76 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
-      "time": "hace 1 h",
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
+      "time": "hace 14 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday"
+    },
+    {
+      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+      "time": "hace 17 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "time": "hace 17 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "AirPods Max 2 Drop to Record Low $399 Price for Cyber Monday",
+      "time": "hace 26 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/29/airpods-max-2-cyber-monday/"
+    },
+    {
+      "title": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
+      "time": "hace 59 min",
       "source": "BBC Mundo",
       "link": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "time": "hace 3 h",
-      "source": "Hacker News",
-      "link": "https://www.attentionshoppers.net/"
-    },
-    {
-      "title": "El Alavés asalta el Bernabéu y frena al Real Madrid",
-      "time": "hace 3 h",
+      "title": "Concluye sin acuerdos la reunión entre Eisenkot y Netanyahu para formar un Gobierno de unidad nacional",
+      "time": "hace 1 h",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/deportes/20261129-el-alav%C3%A9s-asalta-bernab%C3%A9u-frena-real-madrid"
+      "link": "https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional"
     },
     {
-      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-      "time": "hace 3 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/"
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "time": "hace 4 h",
+      "source": "Hacker News",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
     },
     {
-      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
-      "time": "hace 3 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/"
-    },
-    {
-      "title": "Almost every great Black Friday deal is still available",
-      "time": "hace 5 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+      "title": "El Gobierno de China advierte que \"reunificación\" con Taiwán es \"inevitable\"",
+      "time": "hace 10 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjBtN3c3QVZSbTVYM284X2ItTC1zdGxmdl9TbENjcHRrb096T0w4b0tGbm9taHdCTTNxSDRGNmVaVXh6cjMtUm52SjgtWHVOTGlEZUN5bndOSVhjN0Q0QUM3YzVHOFZpNWpKbXhtQWpYSWR5YzMyLWtOTU16VWstWkxLYndMVkVDOFJTVWsyV2JMeFN2b0J5d2VlODc4NW9hSktHTFUwMnVnNW8zMDV6UjBlaHdiWjRVeXZhY0VoVE9oWXhna2tfTjE2VzI1WnhpcU5NUEppU1PSAdgBQVVfeXFMTlROZDdIT3liOGpSeHN2LVUxbmxXQ181OTgtMTd0anBSdktxS28ydjZQRkUzTDRVSGJpVVM4clNqUXU4UVZpWHpzQmlJTXppQm1KNkNHcXJ2dnBWWDJSZ3U5LUtybVJzZ0hPclVjOWJhX1ptWmdneEl1aHhKQUFhWnRuQjdJaXlJQ0ZXaWF6MEVlRk9sY0JSVUh4TjdmQldkME02Um1fQlJvLWhIS2pvR3dTNVduaTdDQXpobzJ4Z19NTFczbl9MVFZUckVaMEUyTzJtUGt3RFI1?oc=5"
     },
     {
       "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
-      "time": "hace 5 h",
+      "time": "hace 15 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/"
     },
     {
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "time": "hace 8 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Pensions and benefits services still down after 'cyber incident'",
-      "time": "hace 13 h",
+      "time": "hace 23 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Here Are the Best Apple Black Friday Leftover Deals You Can Get Today",
-      "time": "hace 14 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/11/28/best-apple-black-friday-leftover-deals/"
-    },
-    {
       "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "time": "hace 17 h",
+      "time": "hace 1 d",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
     },
     {
-      "title": "Relatora ONU irá a México tras dos noches en aeropuerto de Costa Rica",
-      "time": "hace 21 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZEVQOVQ2QWdvMmNCSjl1TVVsb05RdHJ1ZVJDR1FsSFZDRjFRNzJrRmdBTDhVNldiWm1GNksyc0NreUcxSFhWYmowbFdDbFBDSEF6eTNQQ2ZMekk2clREZzdURmJGSVd2ZmJNNGU5NFJwVTNrNlZ1Q0tQbmtVNjFydWtjWkhfWjZ1LXpNUGdfVVB0YS1XMlVYQlgwWndfVGhEZmJrU0h3dHd6b1ZaMkZLVWdtYjNMbjNNVktKUHBScDNVc0FDUF9hbDFSVEJTYlhwczB5T3JlcXhMVElpTENHamJDWFZpemV2MVB6OHB4ZkFQSUVONDNZZnhoZzMxd1FLbTQ0?oc=5"
+      "title": "Llaman a Fiscalía de CDMX a investigar denuncia de Ximena Santaolalla: \"el tiempo no disminuye la gravedad de los hechos\"",
+      "time": "hace 1 d",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTUZSSHRBQ2tFamJPT0FxTGJNdm1IZVU2VnltV1ByeG03N3V0SWg0SUZPZGF6emVzY3lxZ1dSOFhxdkN3WXV3UXg1OUdvREd0UkdiX2hUVUJRZVVRT1lSaExfeEc3NWNGMDhoWWVzU3pBLVdnZ2hKYWZHejM0MTg4b2FJQUctOHM0UVlnamhVQ2REbzBWendqdmVKZHdsaGFWZDNxbGQ4UXZZQWNRUHlSZ1Nwd0FnNFRwRl9NOWRha1pWb0ZkTC0zU3BKc0JxZU9fX0c0eTdSRzYyaHpkYXR5dzNUa0Flem5mVFI00gH_AUFVX3lxTFBraXdIVG5mRjgweE0zbmQ2akZpMHhkRnExMUJUbnJrdGNzc0JTMERHNnl1SE1QZVFka3psM3lnT2xtZlZ0b2ZJa3hrT0NVVTJkY21KYllSbjdFSmVVZEtIbEZCcHA5V2Q3M19rMTA1OVo1dTRiRmlOZjNXaDB0akRzNzYyUFFXWXNzSlJHOHRQTTV3dTJoNjFCcnlQaHFqUGxWd0hjYy05Um9ORS1mX3VDeG0wdVJtMjI5VW9aUlh6Z0x6eHFpVk9Bank2dGlBcTlWWG1Hd09PZ3kxelptZ19iSWU4dmpkUFFudGpuOFhydGdkTU9CRXpMWktjNXItQQ?oc=5"
     },
     {
       "title": "The best Black Friday deals Ars could find",
@@ -82,16 +82,11 @@
     },
     {
       "title": "¿Cómo ha avanzado la medicina estética en México? Experto responde a adn40",
-      "time": "hace 1165 d",
+      "time": "hace 1166 d",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBhOWFKRnFPTUpablJnUVNwMFAxaExiOVJNRHF2ZjV3VDFWSmtlTkMzTlNBU29pSDJiWG5RTllBV1JSbG5zYTlTbGt0aTJ3OUFTTkZvMldKbGJOcnF1Vm1IU2ZIbzZKdUpQaDgyLUpHQ1FweFA3VWJvQWJyNmpocHlQcnFHYUZjR3N0RlFn?oc=5"
     }
   ],
-  "updated": "2026-11-29 05:41 UTC",
-  "failed": [
-    {
-      "source": "El Universal",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "updated": "2026-11-29 15:04 UTC",
+  "failed": []
 }
