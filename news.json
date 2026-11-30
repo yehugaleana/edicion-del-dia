@@ -3,70 +3,76 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "time": "hace 13 min",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "time": "hace 18 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/"
     },
     {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "time": "hace 14 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Sudoku's Hidden Rule",
-      "time": "hace 2 h",
-      "source": "Hacker News",
-      "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
-    },
-    {
-      "title": "\"España ha pedido un cambio contundente\": Alberto Núñez Feijóo",
-      "time": "hace 2 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261130-espa%C3%B1a-ha-pedido-un-cambio-contundente-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o"
-    },
-    {
-      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
-      "time": "hace 4 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/"
-    },
-    {
-      "title": "The best Cyber Monday deals you can already shop",
-      "time": "hace 5 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
-    },
-    {
-      "title": "Elecciones en España: el conservador PP logra la victoria y podrá gobernar con el apoyo de la extrema derecha de Vox",
-      "time": "hace 6 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "time": "hace 11 h",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "time": "hace 36 min",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
     },
     {
-      "title": "iPod Nano Can Finally Run iOS",
-      "time": "hace 12 h",
+      "title": "\"Vox impone su línea ideológica\": la extrema derecha a las puertas del poder en España",
+      "time": "hace 39 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/europa/20261130-vox-impone-su-l%C3%ADnea-ideol%C3%B3gica-la-extrema-derecha-a-las-puertas-del-poder-en-espa%C3%B1a"
+    },
+    {
+      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+      "time": "hace 58 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/"
+    },
+    {
+      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+    },
+    {
+      "title": "My favorite Govee lamps are more than 30 percent off today",
+      "time": "hace 1 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale"
+    },
+    {
+      "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
+      "time": "hace 2 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/"
+      "link": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/"
     },
     {
-      "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
-      "time": "hace 14 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/"
+      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "time": "hace 2 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Elecciones en España: PP y Vox tendrían mayoría absoluta en recuento \"de infarto\" ya concluido",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "time": "hace 2 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "time": "hace 5 h",
+      "source": "Hacker News",
+      "link": "https://twitter.com/justalexoki/status/2127397764250456277"
+    },
+    {
+      "title": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+      "time": "hace 7 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Elecciones en España: PP y Vox obtienen una amplia mayoría absoluta",
       "time": "hace 16 h",
       "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd2x3MW5xb3EyZjdSWHFlQXdNYTljWXh0eFRPMTU1QW9WVWxuTWIxZEdVeU9zY2NyTG1rS2dMV1pkTzd2RGpMOVlhMVdRWFc1SlpBTXMxODFmRW10d29rZzA5RHZpWHptVnBHaGhHT0wzZElqT28wS09iMkdsNS1aQkxGbDJjWjRJdjQzZlZlNk9qbFlkZE03Q3VmS2xnemF0S3dxWmZfVGZyQnU3azJIbDdFWXR4S2QwYlgxVHU0U0g3eFUtY3RfOFFVQ0oyR0wtVjAtM2JsVWVCYTlJbDk0LU83MEM1eGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDg3UWZwaHpSNWtySnN6WWpTTWt4OFM5VTRDZ2Q4MEZsNUVhYnkwUHR4R0loM3k3M1VzS1JsSnlXNFBlMEVITERHYUFpb2Qwb1kxdkMzbHR3STJ6X0NtSEdxSm00N3BncW5uZWJzMms2M2NZWWFwTjFIRTJ3RlljSUNkc091N3d2THVvVF96OGpEYmxpS2JkaExlTHpQQmFVNXVTbk9wdHhEbS1YWVpaX1FXd3RJWk9QTUIxa3h0c055WmRFS29EZjd5dFBCaEpnaFZ4OHc3bnZLbnhES0E?oc=5"
     },
     {
       "title": "\"Welcome to America\": Exjefe de la DEA pide que México envíe a Rocha Moya y \"El Chapo Isidro\" a EU; sería \"un mensaje contundente\"",
@@ -75,18 +81,12 @@
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2FkZGlqSUtBZV9tZzFnWjRKZEk2OGs5YkJBMVFabGZScGZIV3NrRG0ySi1YVi0weUEzMHZEeHVJa3JtMGg1cVkzR1dPUXZRLXBycExCdUVlZ1h4OXFOdEtxc2toaFFoNVVqalZZOTBpMWxldDl1U3VQTVpXMFpXYnJNSkp3YzM4TDU3Ym13TndETG55MVExallreU42d1RLbkdvNko3ckZWN1ltSDVScGJlRDA1R0NNLWFDRjI5N2JuZS1FeXhRTVl6TjFzcjJ3Q3JPRFQ5bWN3ODBLNnRLUUNjTUR0cXlqWnZaVUpEV0x2d9IBhgJBVV95cUxNcnNuM2F0Rmh1VmhFX3NXb29mOTFuM0VwZmtGNzUtUFRBSVpXRDFTNlRRZ19WN3JudkdQTElGa3pxaVhMbG5YQ3U1U3piUmkzUUo5cmNqcVpOU2Q4SFIxU1hibmtsYjd0ZnFqSGVZcE9fb0tOa29CTkFMUFVQME1JV3dFTHZvMDVjRU1wM2VDZDY1cURDWm9LcVNFdEpwUi1aWjVadGdWQW5QNDNCZ2dsZm5BX2Vyd3NZRDRqZmlNanhRaGJLVTBVbE82OXVRRXlINlpnNzVZQTR6OWs0WGtwNGhtS0kyXzVGNEdXb1ZJNHdaeUZTMjdwOF9mcWpXa2FNajVjeUl3?oc=5"
     },
     {
-      "title": "Bloqueos CDMX hoy: ¿Qué calles estarán cerradas este sábado?",
-      "time": "hace 1 d",
+      "title": "¿Cómo ha avanzado la medicina estética en México? Experto responde a adn40",
+      "time": "hace 1167 d",
       "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2doUWtEUS1nVG1XNnBveUpOcUlvU3d1WnZpSXZnYXdJbHAwTzJoRFJ0WFJMQURTVlhqV1NZZmNCMG1CckJyVTFfN2N3bS04NWJ6RGJCQ3Y2MUNkUHRXTWVUdmtFbTFfRTltTWV0WGZJdEowZzFSUjJKcjJGRW1YWklKc19EcGxZU1NCbWxQRmMyTjdpZWtJM2ZKYm8?oc=5"
-    },
-    {
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "time": "hace 1 d",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBhOWFKRnFPTUpablJnUVNwMFAxaExiOVJNRHF2ZjV3VDFWSmtlTkMzTlNBU29pSDJiWG5RTllBV1JSbG5zYTlTbGt0aTJ3OUFTTkZvMldKbGJOcnF1Vm1IU2ZIbzZKdUpQaDgyLUpHQ1FweFA3VWJvQWJyNmpocHlQcnFHYUZjR3N0RlFn?oc=5"
     }
   ],
-  "updated": "2026-11-30 06:17 UTC",
+  "updated": "2026-11-30 20:50 UTC",
   "failed": []
 }
