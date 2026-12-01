@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
-      "time": "hace 18 min",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "time": "hace 36 min",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-    },
-    {
-      "title": "\"Vox impone su línea ideológica\": la extrema derecha a las puertas del poder en España",
-      "time": "hace 39 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/europa/20261130-vox-impone-su-l%C3%ADnea-ideol%C3%B3gica-la-extrema-derecha-a-las-puertas-del-poder-en-espa%C3%B1a"
-    },
-    {
-      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-      "time": "hace 58 min",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/"
-    },
-    {
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "time": "hace 1 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
-    },
-    {
-      "title": "My favorite Govee lamps are more than 30 percent off today",
-      "time": "hace 1 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale"
-    },
-    {
-      "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
-      "time": "hace 2 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/"
-    },
-    {
-      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-      "time": "hace 2 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "time": "hace 2 h",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "time": "hace 1 min",
       "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "title": "El CEO de Nvidia, Jensen Huang, afronta interrogatorio en el Congreso de EE. UU. por escándalo de espionaje",
+      "time": "hace 21 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-el-ceo-de-nvidia-jensen-huang-afronta-interrogatorio-en-el-congreso-de-ee-uu-por-esc%C3%A1ndalo-de-espionaje"
+    },
+    {
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "time": "hace 1 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"
+    },
+    {
+      "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+      "time": "hace 4 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
       "time": "hace 5 h",
-      "source": "Hacker News",
-      "link": "https://twitter.com/justalexoki/status/2127397764250456277"
-    },
-    {
-      "title": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-      "time": "hace 7 h",
       "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Elecciones en España: PP y Vox obtienen una amplia mayoría absoluta",
-      "time": "hace 16 h",
+      "title": "Presidente de Francia Macron pide a Trump \"abstenerse de interferir\" en las próximas elecciones",
+      "time": "hace 6 h",
       "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORDg3UWZwaHpSNWtySnN6WWpTTWt4OFM5VTRDZ2Q4MEZsNUVhYnkwUHR4R0loM3k3M1VzS1JsSnlXNFBlMEVITERHYUFpb2Qwb1kxdkMzbHR3STJ6X0NtSEdxSm00N3BncW5uZWJzMms2M2NZWWFwTjFIRTJ3RlljSUNkc091N3d2THVvVF96OGpEYmxpS2JkaExlTHpQQmFVNXVTbk9wdHhEbS1YWVpaX1FXd3RJWk9QTUIxa3h0c055WmRFS29EZjd5dFBCaEpnaFZ4OHc3bnZLbnhES0E?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWI1WDJvaUtrbHEweEZzeFJ0eUl2amw3em1KSVQ2WWwxYjk5Zko5cGVDVGlKZ2d5VzUtOXpVSllNSXotUnU5aTF4S25NcE1NMlhMR2hzblhuVllLUFctNnJ0UjNkX0JxbDFNWHdvdWtuOTdCTF9mNFZ4ZkFZOWt5LU1SUHNUZkstbkMwUmlZbk1jYjdGT2p4T3NaYjYyZWlOTFExVlE3U2RZVkxaYkc5YWtZazIySHhoZlFaNE0wTdIBvwFBVV95cUxOWV9peEtjS25tMHpmczJBYWhBMlFncHdMSVRKOGdBV09Ubk5GSU1NeEc3cWI5NEgzeDJfS2U1WDJkZmdFQlk5VnNGczRwaUZ0ZkdDR0wwVDZkbDBteE1lZkVVbTdneVdLMnh5NldwQWo0aTkzb1JmM2NRbXZuVG11empCZ3A3WmJnZ2JHa25waTA2VWJxT01FeWxPZXZBaU1NalZXSmV2V082MmNiUlNzUW44WGlqMDBkX0ZXWFBFOA?oc=5"
     },
     {
-      "title": "\"Welcome to America\": Exjefe de la DEA pide que México envíe a Rocha Moya y \"El Chapo Isidro\" a EU; sería \"un mensaje contundente\"",
-      "time": "hace 1 d",
+      "title": "PSA: Don't Update Google Authenticator on iOS 27 Right Now",
+      "time": "hace 8 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/"
+    },
+    {
+      "title": "Google Adding AI Training Opt-Out for Search History",
+      "time": "hace 8 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/"
+    },
+    {
+      "title": "Consejo General del INE aprueba mantener sin cambios fórmula de distribución de diputaciones plurinominales",
+      "time": "hace 9 h",
       "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2FkZGlqSUtBZV9tZzFnWjRKZEk2OGs5YkJBMVFabGZScGZIV3NrRG0ySi1YVi0weUEzMHZEeHVJa3JtMGg1cVkzR1dPUXZRLXBycExCdUVlZ1h4OXFOdEtxc2toaFFoNVVqalZZOTBpMWxldDl1U3VQTVpXMFpXYnJNSkp3YzM4TDU3Ym13TndETG55MVExallreU42d1RLbkdvNko3ckZWN1ltSDVScGJlRDA1R0NNLWFDRjI5N2JuZS1FeXhRTVl6TjFzcjJ3Q3JPRFQ5bWN3ODBLNnRLUUNjTUR0cXlqWnZaVUpEV0x2d9IBhgJBVV95cUxNcnNuM2F0Rmh1VmhFX3NXb29mOTFuM0VwZmtGNzUtUFRBSVpXRDFTNlRRZ19WN3JudkdQTElGa3pxaVhMbG5YQ3U1U3piUmkzUUo5cmNqcVpOU2Q4SFIxU1hibmtsYjd0ZnFqSGVZcE9fb0tOa29CTkFMUFVQME1JV3dFTHZvMDVjRU1wM2VDZDY1cURDWm9LcVNFdEpwUi1aWjVadGdWQW5QNDNCZ2dsZm5BX2Vyd3NZRDRqZmlNanhRaGJLVTBVbE82OXVRRXlINlpnNzVZQTR6OWs0WGtwNGhtS0kyXzVGNEdXb1ZJNHdaeUZTMjdwOF9mcWpXa2FNajVjeUl3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMVJXQ2U3U0g1b1BnZlBpRWdZdE5OdGR1U2hzMncwamtFMGJ4WFg3X3VTcVVXdjVpSDgxSkpjbDVOSlpOV3ZONkdVVW5uRXJrcnJ4YzM1dkZFaU5oU0JpUWFuWV9Ma3pHQUNpWG5TWkpDRkdzWWRMVE00WTIzVG9XVUp5LXRrdlVqWlJ3aC12eXVkcTVXSE5IVnQ1X0JaVnZ1Rmh4SGN1emNLeDhtWUZmT1JnaFQ0Mk50aUNhdWJPVmxSLW1tb2RRSkhzUHktV3YyQ1IxQlFxSTllb2drRTJ6YldPbVE?oc=5"
     },
     {
-      "title": "¿Cómo ha avanzado la medicina estética en México? Experto responde a adn40",
-      "time": "hace 1167 d",
+      "title": "Sandra Cuevas denuncia INSEGURIDAD en la CDMX y ofrece recompensa de 100 mil tras asalto a su hermano",
+      "time": "hace 10 h",
       "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBhOWFKRnFPTUpablJnUVNwMFAxaExiOVJNRHF2ZjV3VDFWSmtlTkMzTlNBU29pSDJiWG5RTllBV1JSbG5zYTlTbGt0aTJ3OUFTTkZvMldKbGJOcnF1Vm1IU2ZIbzZKdUpQaDgyLUpHQ1FweFA3VWJvQWJyNmpocHlQcnFHYUZjR3N0RlFn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUmtQX0xqZ1V3RVloY3VvUFVHQTRCaDRzbE9VNk1NelNkREZpcWtFeDZSY0swazVubWo5UUV4dVFDV2plTGh2aHFyN2VCNXlWVkM4TEFhV093Z0tFMlJ1WS1teTlYWE0wOW9tMFNla01DSjFhNVZzbzRjVU5EenlNQ09pNGp1dXVRU1M0T3pLQzhUN2dKS2NsZlhmMENRX0Z5MVZUaFBpRUJhajdKVGR6UGRtQTk4eXBrQnVLcVJFYkZzdjF0b2FFWW53ZVRyM3ZPR1ppZUlBMHA?oc=5"
+    },
+    {
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "time": "hace 10 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "time": "hace 11 h",
+      "source": "Hacker News",
+      "link": "https://cirg.org/statements/1/"
+    },
+    {
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "time": "hace 12 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+    },
+    {
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "time": "hace 15 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf"
     }
   ],
-  "updated": "2026-11-30 20:50 UTC",
+  "updated": "2026-12-01 10:24 UTC",
   "failed": []
 }
