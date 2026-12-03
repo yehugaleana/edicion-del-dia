@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "time": "hace 28 min",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss"
+      "title": "M6 MacBook Pro Cyber Week Deal Takes $250 Off Select Models",
+      "time": "hace 14 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/03/m6-macbook-pro-cyber-week/"
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "title": "Can Ford democratize hands-free driving?",
+      "time": "hace 15 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
+    },
+    {
+      "title": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+      "time": "hace 16 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/programas/ciencia-y-tecnolog%C3%ADa/20261203-la-nasa-destruir%C3%A1-la-estaci%C3%B3n-espacial-internacional-as%C3%AD-ser%C3%A1-el-final"
+    },
+    {
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "time": "hace 29 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/"
+    },
+    {
+      "title": "Motorola Signature 27 Review: Daring and Decadent",
+      "time": "hace 30 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/review/motorola-signature-27/"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "time": "hace 32 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "time": "hace 32 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Apple Music Launches as a Native App in BMW and Mini Vehicles",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles/"
+    },
+    {
+      "title": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos  que intentan llegar por mar a las islas Canarias",
+      "time": "hace 1 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cwg7lve109ego?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Stop It. Just Stop It",
       "time": "hace 1 h",
       "source": "Hacker News",
-      "link": "https://deepmind.google/models/gemma/cellgemma/"
+      "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
     },
     {
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
       "time": "hace 2 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
     },
     {
-      "title": "TurboTax Full Service Coupons This December 2026",
-      "time": "hace 4 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/turbotax-coupon/"
-    },
-    {
-      "title": "El vacío que deja la salida de Pedro Sánchez dentro de la izquierda en la escena internacional",
-      "time": "hace 5 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "20 años de France 24: nuestros periodistas relatan la guerra en Ucrania",
+      "title": "Maneja millones de Conagua… y un Porsche; ASF detecta irregularidades por 85.7 mdp en obras a cargo de Felipe Zataráin",
       "time": "hace 6 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261202-20-a%C3%B1os-de-france-24-nuestros-periodistas-relatan-la-guerra-en-ucrania"
-    },
-    {
-      "title": "Tim Cook and John Ternus Pay Tribute to Warren Buffett",
-      "time": "hace 9 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/01/cook-ternus-warren-buffett-tribute/"
-    },
-    {
-      "title": "Muere el legendario inversionista estadounidense Warren Buffett, a los 96 años",
-      "time": "hace 9 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnlGQ1cycXdkcW9WNzRBZzlHaFVvclNfNGtiQXR3dnVUOW9jV2dZUEk5NGFGQWpyRDEwZUZmS1pPdUl5QWRzQlEzdnIxNkRZYllWUFNyR3lIa1dpdWp4N09HdXNIMFBEVlBGMXRVcWZIdXdEc1Z1UUhSZ0lzZW41Wko1YV94UUE0TnNuR2xxc3pKYTJ2QVMzWG0yTjPSAZwBQVVfeXFMT1Juckx4VTZaQnRuZjgzd1RpaDA5VGtUbmk2N2VYNmpiSFpjdk9IUm1IYXFYSFV2M0JQaEprM19QcEtvTi1fUnZUUEpJOUhpVGpaelhCMmREWjFLM2RkRjFmQXNiNWlqT3lIa3F3T3ZGbGxRbm0ycHhzMUxTSTY5QU81UHNvdW93YTFCQmc0em1mZklLUlVRQnRtOW1F?oc=5"
-    },
-    {
-      "title": "Disney Finishes Merging Disney+ and Hulu Apps",
-      "time": "hace 9 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/01/disney-hulu-app-merged/"
-    },
-    {
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-      "time": "hace 11 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
-    },
-    {
-      "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-      "time": "hace 11 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor"
-    },
-    {
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "time": "hace 12 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
-    },
-    {
-      "title": "Morena lidera encuesta rumbo a comicios de 2027, pero los electores quieren contrapesos",
-      "time": "hace 1 d",
       "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQVpRTUZjOEU1TF9VVWpxZXhVVXMwX0VqTFgxVm1hV2FKU0dNTGhmQWpocnVCbkJzZ0J4eHRCRFlrUnY5WXd5NFYxNFRsM3djSElRMV84VnZwOFUzVTY4dHJZa2N5a244SHNaRDVzMzNaakxEVFYteWk2R0hRUXdwYWt5bks1cU5BZDV3VjlqaTVubGxqQ2xWTU5ncmdoZFI5QllQa2JfcFoxZGg5NXF2UENxMVZBaDJOUXZMM3U2SUNzckhxdGJVcGNtcHdnbGpZcW93WUFvTlVGa2pxVXYxOGlmdWNsVThJTTZRT9IBgAJBVV95cUxPMjdJZGpnWWJ1blBReGlSXzJZQU4zR1dPSmZUZ2YzakpLYUtqWHZTQkQ0dnAzYWJSMldMVEVaa25jMTdDV1RVZzE4YVlHSm9zVE9FNHlCOGtfeVlrQ3c5OVJRb3FTSmJxSWJFeFh2Nmtub2tTZnRzanZJVnBNd3JDWHV3MEV1Vk9mWV95ZTR1ai1JelM1d0ZVd1dESVJZblJJZVFIX2hKb3dZT1AtekR4Wjh4UnZ1T3RmMDBNUmxmZU1sSWpKa3BMZ2xKZEY1c1l4eWdRMjVWbHNtMEdKdXJaMVBWZERSa2tPc0Q3WmhOUnFqY1BVSVhmbzBTY0hKLWt0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXh1VVNmTTBROTVJclVwT1VnNThtUEFWUWpxcFNUTW51b0E0QzFfSC00QkE4eVZnRDY2NWt4UVlGbE1obXBKOEVYNEpNUnJmNXUxWHhyRUNFMW1SMXJ0el9EVW1naUlyaE9lTVVFVFM1S3pvSjIwbDFGNDBWdkk1b28xZDdDbHlqUlFLcXdDTmtfWFdNNnFjb21COERZS0g2d2VhQ2tsQ0VBcnZKNDZEOGRQQlJ1aXB6bjhSOG52R2ltRTBLZ3JHNV84SEpDNEpncDc2WFl5NHpUMFFsdWJBVDEyNFFEUzd0aXfSAf4BQVVfeXFMUGpFRFppZ2VLeVZabEh4eGJhQzg0LVNTYUxqTGJKRTJxTHBOOUdiT05RLTVvZ2Fvc2VrTm5acGd2OFRYdWRHZWJuaXhrOGItQWRjOFRyVHgwdEZNMkZLODNXVWI3TzNVR0VfQW1Yb0h1TC1KT3dJSktCVVlpR25YeVZZT21jaFlYcUhWVnJUMm1XUHJXdnFsSjUyaFZaWnphMEprRW1RT0Q3UWdpQ2R2bjhOT3UzMU9xcmRkbGZLRG1RcTg1N0FILUdVRjhWM1R5ZFNobllvQ0dPd0g4RWh4MFlYWE1OWUZCLS1CZ3Z6TkdtbjY0MFpwOHQtanA4MHc?oc=5"
     },
     {
-      "title": "¡Balean al hermano de Sandra Cuevas! Denuncia asalto en CDMX y ofrece 100 mil pesos por los responsables",
-      "time": "hace 1 d",
+      "title": "El jefe de Nvidia reconoció el desvío de chips hacia China, algo que hasta ahora había negado",
+      "time": "hace 17 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY1B0dnVOQzh6cHZXSjlrY0pCRUozcmhSZ3l2NnJpb3lPd0dDazlOOWZQSkNodF9WR292MGYzSGh2ckpUTWgyaVN0bkxTT3ZBc0hTbWtWUmhNWDFhd1BaZTk0enJOZ2xTTU1RZHhMcjhfZktveThXY2dveFRpWDBjSDNLbFNQajRNT1Bub3pzRDU5RllWaXZCRGFKdmVWUFY3WFlJblljSXljNDVWT0RGOEdpZWJCWGlvX2NJcjVwRnVBME5YX2lDWGNlS2ZtRDFYMnpOYXg2dHFTWFNkazJIbnczQl95RlRWSjJpNG1uanhOVjMxNTVidzctSDFmT1ZvcUhB0gGDAkFVX3lxTE1oYkFMY0hyeUdPU3lWVXVVRUxFMEhJTTRhbWkzbGdjWjVsenBTcFktalJ3bHE0NThFRFZTdWxyUVBRWGhMSFE5TWxUSHpjYmU2YlBZM0dzczA0QnFtbFNYUWFEdWlSWHZ5d0ZuX05hbFRUMVB5eEd4akQxYXVfQmRWRHhCTWQyeXFtRmg2aThydjZmbGgzdklySmplRG9wYXRXaEFZMUMtV3JWOWxKajhhODlpVGpfRE5zNXNrSkN2MHVkYTlJaE5QdE9oUm9kNFhVNTFFcTYwWXUzcmk4SkFqaWdWOFV0bkJqOUt1aHY3VUNsUXgwVzdxNDlPZ1hhRTJSeUk?oc=5"
+    },
+    {
+      "title": "Vacunación COVID-19: ¿Tienes 30 años? Te decimos cómo registrarte",
+      "time": "hace 1980 d",
       "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUmtQX0xqZ1V3RVloY3VvUFVHQTRCaDRzbE9VNk1NelNkREZpcWtFeDZSY0swazVubWo5UUV4dVFDV2plTGh2aHFyN2VCNXlWVkM4TEFhV093Z0tFMlJ1WS1teTlYWE0wOW9tMFNla01DSjFhNVZzbzRjVU5EenlNQ09pNGp1dXVRU1M0T3pLQzhUN2dKS2NsZlhmMENRX0Z5MVZUaFBpRUJhajdKVGR6UGRtQTk4eXBrQnVLcVJFYkZzdjF0b2FFWW53ZVRyM3ZPR1ppZUlBMHA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXpYdlp5UDZocmJfZUFhQzYyMkxtOUY4V0JtQmU3X2dUamJ1eS11QjFwM25YNHRYRDZORF9tRGlYRWpodTBEVDBYc0V3ZkNJYWN0dmxUb2ZYTmFSYjBMTFR5SmtMSmZBd2JxT3RTT0Y3TUkzUkVlX0VoVl9saGpLX3ZKeEI5WDg?oc=5"
     }
   ],
-  "updated": "2026-12-02 10:08 UTC",
+  "updated": "2026-12-03 14:30 UTC",
   "failed": []
 }
