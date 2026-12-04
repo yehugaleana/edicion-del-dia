@@ -3,82 +3,82 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "time": "hace 3 min",
+      "title": "La vicepresidenta de Filipinas niega ante el Senado los cargos por enriquecimiento ilícito",
+      "time": "hace 9 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/asia-pac%C3%ADfico/20261204-la-vicepresidenta-de-filipinas-niega-ante-el-senado-los-cargos-por-enriquecimiento-il%C3%ADcito"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "time": "hace 10 min",
       "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Intellectual Debt After Generative AI",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "time": "hace 17 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+    },
+    {
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "time": "hace 51 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
+    },
+    {
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
       "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+    },
+    {
+      "title": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/"
+    },
+    {
+      "title": "Disney+ App Now Optimized for iPhone Duo",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "time": "hace 2 h",
       "source": "Hacker News",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      "link": "https://an.dywa.ng/ecc.html"
     },
     {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "time": "hace 1 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
       "time": "hace 2 h",
       "source": "Wired",
-      "link": "https://www.wired.com/story/disney-plus-discounts/"
+      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
     },
     {
-      "title": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
       "time": "hace 3 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss"
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "¿Qué es la criptografía poscuántica y por qué urge adoptarla?",
-      "time": "hace 5 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261204-qu%C3%A9-es-la-criptograf%C3%ADa-poscu%C3%A1ntica-y-por-qu%C3%A9-urge-adoptarla"
-    },
-    {
-      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
-      "time": "hace 6 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/"
-    },
-    {
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "time": "hace 8 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
-    },
-    {
-      "title": "Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo",
-      "time": "hace 9 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/"
-    },
-    {
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "time": "hace 10 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
-    },
-    {
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "time": "hace 10 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
-    },
-    {
-      "title": "¡Que no te agarren las prisas! Así aplica el Doble Hoy No Circula en CDMX y Edomex por contingencia ambiental.",
-      "time": "hace 11 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb3pCQXZja1hYRGZUeWszdWNFU1llTFhza2hxUUFDd2FEUy00Tkp3bzdybHE1ZWtDckZ5ajE1alBqQy1BMS1HN0dHSU5qdTJ4eWd6OHZxRlNGdldoa3JmdG0yODFVRG1RTVQwQ0xrc0xia0JBWXk4TGRhazRkVmxhUkpRRjJzQVFWZnNZU2dzS0tTNUpNVDByalk5eU04VDFKRkNSTDlEOWdhWnJlMjZmM0wzamU0YXljcGlzQzUxMjAzTWlhdDJmdldIZDB4SXZOVTlqNg?oc=5"
-    },
-    {
-      "title": "Alemania amplía su apoyo a Ucrania para la defensa aérea con interceptores de su arsenal",
-      "time": "hace 12 h",
+      "title": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
+      "time": "hace 4 h",
       "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUko2YUZjaEpRRUhXSVc5TjlLSWZxM0l4WUtTTVJGSmpCa3U4TXd3YnRoRWVkRE1jWmhhWXdYTXZkbHF0N20tTkVYNTZZbFJ0bUYzZHlUN2NZZXFZM212LUlpeHUyVklZTmxzZWRadnM1U2RPTGJ2ejhTdm5yeW9jd0FMUEFyVThQU1I2MjJyVDE2WnpIdENGTC1TSmtFZlpDWC1Bb0VB0gGmAUFVX3lxTE5ZbUg3VC1vZW83RHI5ckVwVjFJYlpqV3ljc0dEZG5XNUFnbjJPU19za3FQSDItLWdQLUNMUHMyYXdseGVDZXJaRzU1RnhkOVp2aTRlN2VETm1aUEdQLTRlNmQ1RkVuOEJTVlBtOFY4eUVLNjVIVXQ2QmhidFNEeml2dmkzUGx3X0g2S25zU2ZMaXhtUlhneDBlbzJNbWdhTjV1ZU5LT1E?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDNXeXNJN2tyN044TkV4eTdaOUt5Ty1pUnNTRmx6cGZpbXRJSzRxc1hoM2lOMHNqbVRld0c5czllYlJ0aXJRdGZ4SGNjaXNnRWNoMmlDMnRMU3ZvQWwwS0p6NzRnd2IySG4xeVZrS0l5Y2NoVXlDajFmWVFDSHhhVWx4THZVclEydVlCRFRDRS1hT2RJR29taURQazA4cDI30gGgAUFVX3lxTE9YYnhSYmZhTXJUZ3FNYlY4a0JfV2JPZzVhQUxXYmNLblZiMmVUVVhBWXBVbnBFLWlfdnVXWG9xaDl4X3FQZU1aZ2xJV3BTWWpGb20xQndNcHlXdFRpckdZS0FsME52YUYzOTZjNTkzal9NcE13Vy1Pa0ZNVFc2RFppR3NvNnNZSDVSVWxGSTY5RWRhOEh1UkNnYU04a2Jwck8?oc=5"
+    },
+    {
+      "title": "Cierre total tras choque múltiple en la autopista Puebla-Veracruz; bloqueos y fuertes accidentes en carreteras",
+      "time": "hace 4 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOE9yX0liZWp1TTlNU1QxLU9Ob1p1NGVjc0QwSEYyT0x5UE1uMnAtNTlnRXFVYzRBc2pDamtNUEJiMEpqZDZlcHAwbHZETUlCR0FWZ0JMaGxmSjNBRWxVeGYzZEJlNUstRHZmUzAzWjhTWXN4eS11RnlYMFNrZkstaW1OZHA3STI0cnNZcGdrbENYSXRLdGZ4cEdSSm52Qkx1LUJ1YWpfZ0FOb2sxN1VzNUR4dUU3ZWwzblczTTAyWmo4RXdMdU9zX2JfenU4cUJLd2dEb0xPa1FZai1fZnRwbG9qQQ?oc=5"
+    },
+    {
+      "title": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
+      "time": "hace 7 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Maneja millones de Conagua… y un Porsche; ASF detecta irregularidades por 85.7 mdp en obras a cargo de Felipe Zataráin",
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXh1VVNmTTBROTVJclVwT1VnNThtUEFWUWpxcFNUTW51b0E0QzFfSC00QkE4eVZnRDY2NWt4UVlGbE1obXBKOEVYNEpNUnJmNXUxWHhyRUNFMW1SMXJ0el9EVW1naUlyaE9lTVVFVFM1S3pvSjIwbDFGNDBWdkk1b28xZDdDbHlqUlFLcXdDTmtfWFdNNnFjb21COERZS0g2d2VhQ2tsQ0VBcnZKNDZEOGRQQlJ1aXB6bjhSOG52R2ltRTBLZ3JHNV84SEpDNEpncDc2WFl5NHpUMFFsdWJBVDEyNFFEUzd0aXfSAf4BQVVfeXFMUGpFRFppZ2VLeVZabEh4eGJhQzg0LVNTYUxqTGJKRTJxTHBOOUdiT05RLTVvZ2Fvc2VrTm5acGd2OFRYdWRHZWJuaXhrOGItQWRjOFRyVHgwdEZNMkZLODNXVWI3TzNVR0VfQW1Yb0h1TC1KT3dJSktCVVlpR25YeVZZT21jaFlYcUhWVnJUMm1XUHJXdnFsSjUyaFZaWnphMEprRW1RT0Q3UWdpQ2R2bjhOT3UzMU9xcmRkbGZLRG1RcTg1N0FILUdVRjhWM1R5ZFNobllvQ0dPd0g4RWh4MFlYWE1OWUZCLS1CZ3Z6TkdtbjY0MFpwOHQtanA4MHc?oc=5"
     }
   ],
-  "updated": "2026-12-04 08:52 UTC",
+  "updated": "2026-12-04 18:44 UTC",
   "failed": []
 }
