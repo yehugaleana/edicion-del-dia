@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "La vicepresidenta de Filipinas niega ante el Senado los cargos por enriquecimiento ilícito",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "time": "hace 7 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
       "time": "hace 9 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/asia-pac%C3%ADfico/20261204-la-vicepresidenta-de-filipinas-niega-ante-el-senado-los-cargos-por-enriquecimiento-il%C3%ADcito"
+      "link": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo"
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "time": "hace 10 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
+      "time": "hace 13 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "time": "hace 17 min",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
-    },
-    {
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "time": "hace 51 min",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
-    },
-    {
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "time": "hace 1 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
-    },
-    {
-      "title": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/"
-    },
-    {
-      "title": "Disney+ App Now Optimized for iPhone Duo",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "time": "hace 2 h",
       "source": "Hacker News",
-      "link": "https://an.dywa.ng/ecc.html"
+      "link": "https://echo.ls/dots-cwc/"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "time": "hace 2 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    },
+    {
+      "title": "15 More iPhone Duo Apps Worth Trying",
+      "time": "hace 2 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "time": "hace 3 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "time": "hace 4 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+    },
+    {
+      "title": "Apple Raises AppleCare+ Prices for Several Macs",
+      "time": "hace 4 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/"
+    },
+    {
+      "title": "Doble Hoy No Circula Sabatino si continúa la Fase 1 de Contingencia Ambiental en el Valle de México en 2026",
+      "time": "hace 6 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHpEWUJSV2FYVDVybFczVFFxZDVqdTVQQkVLTEZlYndEblVsN0lQQzZsSDBPZDdKbEM2b0ZQN1V6UnBXRnRRdTQ5ZmRXT2F3ZktUZUZjZ01zczRHeHFQOXBBN0EzbDN1RS1GSXJBUXhpeTE5S1Jvc1NCdWQ1c0t3TlJHeHZfNHRVQktsXzhlbnRtQ2ZNYnZzMzNTUVJpeGVBVkhvX0tlSXc0Ul9sZkthRjV0ekNTeUZxQnhIYjZnSzdSa1FtRDBGSW1MU1ZhQUx6dTd5ZzUwYnpnQmFGNzJnU01uN1lEV2pYV0E5QTFicw?oc=5"
+    },
+    {
+      "title": "Con uniforme de presa, alcaldesa de Valle de Bravo comparece ante juez en el Edomex",
+      "time": "hace 7 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTDN4dzkzNGZJRGQ5N3BJSnRZVldlcmx2dGxOYUJVNWdBTnlkRVd0Z090Njg2LW81bjY0OVVRQl9fV1F5TTdHaEx6ZVVrbjNxaUhXT1daa1QwbGZfWnJnSnk0WGtneW5PbHFnWHFzVndJNFhrQ242cFlFZHJpRjZpTDR0QUkxSG5TNjZSdnk0ZXJTOWczSC13aWFfOVhtSjdVTHh6bVU5MC14Q2hxTmlZNjhYajZPQmRIUk5wbE1ndUIwYURDc3VQTUUyLU5vdVRFdnpFYTR1aVgwTmhHZkZDOXpXaENtOGtWeTF6Ui12VmhVdW440gGIAkFVX3lxTE9iaEFZd3RWdVB6eFpBZEJtY2NNbnNRaWNPT2RwSkZsVXBuZExQcnNUcXZVak9wREl5Q2Z4NE5USGg5VmQ0MkNRcmpYV2pWR2p2ZXpPbmNJY0VnNXEwaER3V01jaDZMcjJMSTBueGhSZ3hOUzhsODRIcjZyOUhuSlplaTN6Y3kwZXlHdHZaZEFObFpza291emM3dVNLd2hicUVfa3VLRTFZMXppZG5Xc1RBRVplRmd4cnJpSlR0QVF0NHcyQmVZREtublRfX0djTF9uUDVLMHc3UDZoVGJZN0EzQm0wNG84amNNVnQyZTZJbTZHVVRwUU41NzYybmhzZGtabWZlb1JRUg?oc=5"
     },
     {
       "title": "Jensen Huang’s Testimony Was an Embarrassment",
-      "time": "hace 2 h",
+      "time": "hace 10 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
     },
     {
-      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-      "time": "hace 3 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
-      "time": "hace 4 h",
+      "time": "hace 11 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDNXeXNJN2tyN044TkV4eTdaOUt5Ty1pUnNTRmx6cGZpbXRJSzRxc1hoM2lOMHNqbVRld0c5czllYlJ0aXJRdGZ4SGNjaXNnRWNoMmlDMnRMU3ZvQWwwS0p6NzRnd2IySG4xeVZrS0l5Y2NoVXlDajFmWVFDSHhhVWx4THZVclEydVlCRFRDRS1hT2RJR29taURQazA4cDI30gGgAUFVX3lxTE9YYnhSYmZhTXJUZ3FNYlY4a0JfV2JPZzVhQUxXYmNLblZiMmVUVVhBWXBVbnBFLWlfdnVXWG9xaDl4X3FQZU1aZ2xJV3BTWWpGb20xQndNcHlXdFRpckdZS0FsME52YUYzOTZjNTkzal9NcE13Vy1Pa0ZNVFc2RFppR3NvNnNZSDVSVWxGSTY5RWRhOEh1UkNnYU04a2Jwck8?oc=5"
     },
     {
-      "title": "Cierre total tras choque múltiple en la autopista Puebla-Veracruz; bloqueos y fuertes accidentes en carreteras",
-      "time": "hace 4 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOE9yX0liZWp1TTlNU1QxLU9Ob1p1NGVjc0QwSEYyT0x5UE1uMnAtNTlnRXFVYzRBc2pDamtNUEJiMEpqZDZlcHAwbHZETUlCR0FWZ0JMaGxmSjNBRWxVeGYzZEJlNUstRHZmUzAzWjhTWXN4eS11RnlYMFNrZkstaW1OZHA3STI0cnNZcGdrbENYSXRLdGZ4cEdSSm52Qkx1LUJ1YWpfZ0FOb2sxN1VzNUR4dUU3ZWwzblczTTAyWmo4RXdMdU9zX2JfenU4cUJLd2dEb0xPa1FZai1fZnRwbG9qQQ?oc=5"
-    },
-    {
       "title": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-      "time": "hace 7 h",
+      "time": "hace 14 h",
       "source": "BBC Mundo",
       "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Maneja millones de Conagua… y un Porsche; ASF detecta irregularidades por 85.7 mdp en obras a cargo de Felipe Zataráin",
-      "time": "hace 1 d",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWXh1VVNmTTBROTVJclVwT1VnNThtUEFWUWpxcFNUTW51b0E0QzFfSC00QkE4eVZnRDY2NWt4UVlGbE1obXBKOEVYNEpNUnJmNXUxWHhyRUNFMW1SMXJ0el9EVW1naUlyaE9lTVVFVFM1S3pvSjIwbDFGNDBWdkk1b28xZDdDbHlqUlFLcXdDTmtfWFdNNnFjb21COERZS0g2d2VhQ2tsQ0VBcnZKNDZEOGRQQlJ1aXB6bjhSOG52R2ltRTBLZ3JHNV84SEpDNEpncDc2WFl5NHpUMFFsdWJBVDEyNFFEUzd0aXfSAf4BQVVfeXFMUGpFRFppZ2VLeVZabEh4eGJhQzg0LVNTYUxqTGJKRTJxTHBOOUdiT05RLTVvZ2Fvc2VrTm5acGd2OFRYdWRHZWJuaXhrOGItQWRjOFRyVHgwdEZNMkZLODNXVWI3TzNVR0VfQW1Yb0h1TC1KT3dJSktCVVlpR25YeVZZT21jaFlYcUhWVnJUMm1XUHJXdnFsSjUyaFZaWnphMEprRW1RT0Q3UWdpQ2R2bjhOT3UzMU9xcmRkbGZLRG1RcTg1N0FILUdVRjhWM1R5ZFNobllvQ0dPd0g4RWh4MFlYWE1OWUZCLS1CZ3Z6TkdtbjY0MFpwOHQtanA4MHc?oc=5"
     }
   ],
-  "updated": "2026-12-04 18:44 UTC",
+  "updated": "2026-12-05 02:15 UTC",
   "failed": []
 }
