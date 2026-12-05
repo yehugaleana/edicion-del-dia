@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "time": "hace 7 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
-      "time": "hace 9 min",
+      "title": "¿Nvidia es realmente un peligro para EE. UU.?",
+      "time": "hace 23 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo"
+      "link": "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261205-nvidia-es-realmente-un-peligro-para-ee-uu"
     },
     {
-      "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
-      "time": "hace 13 min",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "time": "hace 55 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "time": "hace 56 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "time": "hace 1 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Attention Costs $100k",
+      "time": "hace 2 h",
       "source": "Hacker News",
-      "link": "https://echo.ls/dots-cwc/"
+      "link": "https://tornikeo.com/your-attention-costs-100k/"
     },
     {
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "time": "hace 2 h",
+      "time": "hace 6 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
     },
     {
+      "title": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+      "time": "hace 7 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "\"Se te borró la sonrisa...\"; alcaldesa de Valle de Bravo rompe en llanto durante audiencia",
+      "time": "hace 12 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUxQbmlBalowS2NXeWxlQlh6SXZrc1lPUzJyRGtrbzJrdWd0MjBiamVjWDFKNlM5XzVkanFvWGdTNFZjSW45SEFQcFVqVlRhOEs3Z2VaTE9vaGZpTnp0aTBsRTl0bzVfTUtQb1NvX3BFVnFoOUhhVmRhVU9WTzU2WkdrNUxzbEJRNHVkak02ZjJYVi0ySzh3TmdqUC1MWjhod2VUUW9WaTNGX1Q4WVI4MmZXV3dKaGY5SmNYUkJHejHSAdQBQVVfeXFMTXJ0WXd5TkoxbXBsUFhyYmFyZDFCQzhTdjBRRFo1OXZLYVFKMUlmRk43ekR0TWRfRWxMNmM1d0hRRzBKWnEtWVBoOC1BYy00TEI5YjNnMmY1RndHYXdYZmp6WGhueHV6bFQ5a2Q4YW1NUVVxZFpJbzFfZEFQcVd3OVUwVDZiVHNMQ252bTdSSzlyRVdVU21pd3J1WVFHTzFyVEFRQ1dsbXRxWWVlbE5jTWpvRG9pS2hieWVteUo1cDZHT3RvQVZ0Q1NNOGFyZ2lTMFRWNks?oc=5"
+    },
+    {
       "title": "15 More iPhone Duo Apps Worth Trying",
-      "time": "hace 2 h",
+      "time": "hace 13 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/"
     },
     {
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "time": "hace 3 h",
+      "time": "hace 14 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
     },
     {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "time": "hace 4 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
-    },
-    {
       "title": "Apple Raises AppleCare+ Prices for Several Macs",
-      "time": "hace 4 h",
+      "time": "hace 15 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/"
     },
     {
       "title": "Doble Hoy No Circula Sabatino si continúa la Fase 1 de Contingencia Ambiental en el Valle de México en 2026",
-      "time": "hace 6 h",
+      "time": "hace 16 h",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHpEWUJSV2FYVDVybFczVFFxZDVqdTVQQkVLTEZlYndEblVsN0lQQzZsSDBPZDdKbEM2b0ZQN1V6UnBXRnRRdTQ5ZmRXT2F3ZktUZUZjZ01zczRHeHFQOXBBN0EzbDN1RS1GSXJBUXhpeTE5S1Jvc1NCdWQ1c0t3TlJHeHZfNHRVQktsXzhlbnRtQ2ZNYnZzMzNTUVJpeGVBVkhvX0tlSXc0Ul9sZkthRjV0ekNTeUZxQnhIYjZnSzdSa1FtRDBGSW1MU1ZhQUx6dTd5ZzUwYnpnQmFGNzJnU01uN1lEV2pYV0E5QTFicw?oc=5"
     },
     {
-      "title": "Con uniforme de presa, alcaldesa de Valle de Bravo comparece ante juez en el Edomex",
-      "time": "hace 7 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTDN4dzkzNGZJRGQ5N3BJSnRZVldlcmx2dGxOYUJVNWdBTnlkRVd0Z090Njg2LW81bjY0OVVRQl9fV1F5TTdHaEx6ZVVrbjNxaUhXT1daa1QwbGZfWnJnSnk0WGtneW5PbHFnWHFzVndJNFhrQ242cFlFZHJpRjZpTDR0QUkxSG5TNjZSdnk0ZXJTOWczSC13aWFfOVhtSjdVTHh6bVU5MC14Q2hxTmlZNjhYajZPQmRIUk5wbE1ndUIwYURDc3VQTUUyLU5vdVRFdnpFYTR1aVgwTmhHZkZDOXpXaENtOGtWeTF6Ui12VmhVdW440gGIAkFVX3lxTE9iaEFZd3RWdVB6eFpBZEJtY2NNbnNRaWNPT2RwSkZsVXBuZExQcnNUcXZVak9wREl5Q2Z4NE5USGg5VmQ0MkNRcmpYV2pWR2p2ZXpPbmNJY0VnNXEwaER3V01jaDZMcjJMSTBueGhSZ3hOUzhsODRIcjZyOUhuSlplaTN6Y3kwZXlHdHZaZEFObFpza291emM3dVNLd2hicUVfa3VLRTFZMXppZG5Xc1RBRVplRmd4cnJpSlR0QVF0NHcyQmVZREtublRfX0djTF9uUDVLMHc3UDZoVGJZN0EzQm0wNG84amNNVnQyZTZJbTZHVVRwUU41NzYybmhzZGtabWZlb1JRUg?oc=5"
-    },
-    {
-      "title": "Jensen Huang’s Testimony Was an Embarrassment",
-      "time": "hace 10 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
-    },
-    {
       "title": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
-      "time": "hace 11 h",
+      "time": "hace 22 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDNXeXNJN2tyN044TkV4eTdaOUt5Ty1pUnNTRmx6cGZpbXRJSzRxc1hoM2lOMHNqbVRld0c5czllYlJ0aXJRdGZ4SGNjaXNnRWNoMmlDMnRMU3ZvQWwwS0p6NzRnd2IySG4xeVZrS0l5Y2NoVXlDajFmWVFDSHhhVWx4THZVclEydVlCRFRDRS1hT2RJR29taURQazA4cDI30gGgAUFVX3lxTE9YYnhSYmZhTXJUZ3FNYlY4a0JfV2JPZzVhQUxXYmNLblZiMmVUVVhBWXBVbnBFLWlfdnVXWG9xaDl4X3FQZU1aZ2xJV3BTWWpGb20xQndNcHlXdFRpckdZS0FsME52YUYzOTZjNTkzal9NcE13Vy1Pa0ZNVFc2RFppR3NvNnNZSDVSVWxGSTY5RWRhOEh1UkNnYU04a2Jwck8?oc=5"
-    },
-    {
-      "title": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-      "time": "hace 14 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "updated": "2026-12-05 02:15 UTC",
+  "updated": "2026-12-05 12:56 UTC",
   "failed": []
 }
