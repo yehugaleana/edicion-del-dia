@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "¿Nvidia es realmente un peligro para EE. UU.?",
-      "time": "hace 23 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261205-nvidia-es-realmente-un-peligro-para-ee-uu"
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "time": "hace 40 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-      "time": "hace 55 min",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "time": "hace 46 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "time": "hace 47 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+    },
+    {
+      "title": "El Ejército de EE. UU. ejecuta a Nidal Hasan, primer fusilamiento en 65 años",
+      "time": "hace 2 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-el-ej%C3%A9rcito-de-ee-uu-se-prepara-para-fusilar-a-nidal-hasan-un-hecho-in%C3%A9dito-en-m%C3%A1s-de-60-a%C3%B1os"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "time": "hace 4 h",
+      "source": "Hacker News",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "Apple's (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around",
+      "time": "hace 5 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/"
+    },
+    {
+      "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
+      "time": "hace 5 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/"
+    },
+    {
+      "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+      "time": "hace 5 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "time": "hace 8 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "time": "hace 9 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
     },
     {
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "time": "hace 56 min",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "time": "hace 1 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "time": "hace 1 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Attention Costs $100k",
-      "time": "hace 2 h",
-      "source": "Hacker News",
-      "link": "https://tornikeo.com/your-attention-costs-100k/"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "time": "hace 6 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-    },
-    {
-      "title": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
-      "time": "hace 7 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss"
+      "title": "Conciertos en CDMX este 5 de diciembre: ¡Snoop Dogg, Caifanes y más llegan a la capital!",
+      "time": "hace 14 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFJXNmpObkRWREItTk5XUjdseFNiUXRTb1FuRVFZNkx4M1FCNTdvTkVzSnUyb3BzUEJ6SnJiUGd0WEs1ODI4RGpTVmpVVGtReF9xNlJqQjkyUEhLWGYzOFJGMlkxOTdnZVFoWC1kNUhZRmVPelk1TmlwM0QxYkhUSko3bXhGUDAtc3ExejFXZ3B1aUNWYmpYRW1SaF8tZm1OeERSVm9aMXpDeXZ1U0JfOE85VVhnVUptb2ZRXy1aUndTa3VOMTJESHhB?oc=5"
     },
     {
       "title": "\"Se te borró la sonrisa...\"; alcaldesa de Valle de Bravo rompe en llanto durante audiencia",
-      "time": "hace 12 h",
+      "time": "hace 20 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUxQbmlBalowS2NXeWxlQlh6SXZrc1lPUzJyRGtrbzJrdWd0MjBiamVjWDFKNlM5XzVkanFvWGdTNFZjSW45SEFQcFVqVlRhOEs3Z2VaTE9vaGZpTnp0aTBsRTl0bzVfTUtQb1NvX3BFVnFoOUhhVmRhVU9WTzU2WkdrNUxzbEJRNHVkak02ZjJYVi0ySzh3TmdqUC1MWjhod2VUUW9WaTNGX1Q4WVI4MmZXV3dKaGY5SmNYUkJHejHSAdQBQVVfeXFMTXJ0WXd5TkoxbXBsUFhyYmFyZDFCQzhTdjBRRFo1OXZLYVFKMUlmRk43ekR0TWRfRWxMNmM1d0hRRzBKWnEtWVBoOC1BYy00TEI5YjNnMmY1RndHYXdYZmp6WGhueHV6bFQ5a2Q4YW1NUVVxZFpJbzFfZEFQcVd3OVUwVDZiVHNMQ252bTdSSzlyRVdVU21pd3J1WVFHTzFyVEFRQ1dsbXRxWWVlbE5jTWpvRG9pS2hieWVteUo1cDZHT3RvQVZ0Q1NNOGFyZ2lTMFRWNks?oc=5"
     },
     {
-      "title": "15 More iPhone Duo Apps Worth Trying",
-      "time": "hace 13 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/"
-    },
-    {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "time": "hace 14 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-    },
-    {
-      "title": "Apple Raises AppleCare+ Prices for Several Macs",
-      "time": "hace 15 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/"
-    },
-    {
-      "title": "Doble Hoy No Circula Sabatino si continúa la Fase 1 de Contingencia Ambiental en el Valle de México en 2026",
-      "time": "hace 16 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHpEWUJSV2FYVDVybFczVFFxZDVqdTVQQkVLTEZlYndEblVsN0lQQzZsSDBPZDdKbEM2b0ZQN1V6UnBXRnRRdTQ5ZmRXT2F3ZktUZUZjZ01zczRHeHFQOXBBN0EzbDN1RS1GSXJBUXhpeTE5S1Jvc1NCdWQ1c0t3TlJHeHZfNHRVQktsXzhlbnRtQ2ZNYnZzMzNTUVJpeGVBVkhvX0tlSXc0Ul9sZkthRjV0ekNTeUZxQnhIYjZnSzdSa1FtRDBGSW1MU1ZhQUx6dTd5ZzUwYnpnQmFGNzJnU01uN1lEV2pYV0E5QTFicw?oc=5"
-    },
-    {
       "title": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación",
-      "time": "hace 22 h",
+      "time": "hace 1 d",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDNXeXNJN2tyN044TkV4eTdaOUt5Ty1pUnNTRmx6cGZpbXRJSzRxc1hoM2lOMHNqbVRld0c5czllYlJ0aXJRdGZ4SGNjaXNnRWNoMmlDMnRMU3ZvQWwwS0p6NzRnd2IySG4xeVZrS0l5Y2NoVXlDajFmWVFDSHhhVWx4THZVclEydVlCRFRDRS1hT2RJR29taURQazA4cDI30gGgAUFVX3lxTE9YYnhSYmZhTXJUZ3FNYlY4a0JfV2JPZzVhQUxXYmNLblZiMmVUVVhBWXBVbnBFLWlfdnVXWG9xaDl4X3FQZU1aZ2xJV3BTWWpGb20xQndNcHlXdFRpckdZS0FsME52YUYzOTZjNTkzal9NcE13Vy1Pa0ZNVFc2RFppR3NvNnNZSDVSVWxGSTY5RWRhOEh1UkNnYU04a2Jwck8?oc=5"
     }
   ],
-  "updated": "2026-12-05 12:56 UTC",
+  "updated": "2026-12-05 21:43 UTC",
   "failed": []
 }
