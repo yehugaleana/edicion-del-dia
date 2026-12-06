@@ -3,10 +3,40 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Informe desde Ciudad de Guatemala: EE. UU. advierte posibles ataques de maras en lugares turísticos",
-      "time": "hace 11 min",
+      "title": "Presidenciales de 2027: Raphaël Glucksmann busca relanzar su candidatura presidencial con su primer mitin en París",
+      "time": "hace 3 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261206-informe-desde-ciudad-de-guatemala-ee-uu-advierte-posibles-ataques-de-maras-en-lugares-tur%C3%ADsticos"
+      "link": "https://www.france24.com/es/francia/20261206-presidenciales-de-2027-rapha%C3%ABl-glucksmann-busca-relanzar-su-candidatura-presidencial-con-su-primer-mitin-en-par%C3%ADs"
+    },
+    {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "time": "hace 37 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "time": "hace 53 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    },
+    {
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "time": "hace 1 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/gallery/the-best-space-heaters/"
+    },
+    {
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+      "time": "hace 2 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -15,78 +45,53 @@
       "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-      "time": "hace 3 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss"
+      "title": "Más de 600.000 militares rusos han muerto en la invasión rusa de Ucrania",
+      "time": "hace 6 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWm1PODhKM3I4OWxEdHZFRmNSNzBMblNyMXB2c0hOWUs1Vlg0a2JrZWtISEtCMXB0Ynd1YjUxWnVxcHhSRG5JQnVRWEVHZVpXanZad3FtNEVJMktJMU45NTg3WVh1U3JSR2ZGOG1MdlVwcFltajBiVWRYbG1rZXNSNzJ2djU3ZkZ1VGNGODFETldTcUnSAZMBQVVfeXFMTVhHUmJKUHl1WXM5VldGODd0SVJlRjdhM3piZnJCWjZ0d0dRZkxrc1ZxVjRBTUNUdzRnVXJHVHVheW8xRDFfeXphLWVDZVRIOEhIRWEwQm92d3BMT2Q4a05iMXBwVHhHWnBqT3NFRUw4eFFTRkRsN2xid2s4WTQ0V2lPTUhLN21NMmJOZGstdkkwYTdF?oc=5"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "time": "hace 7 h",
+      "source": "Hacker News",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
     },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "time": "hace 4 h",
+      "time": "hace 14 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     },
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "time": "hace 5 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "US official: China tested a new kind of space weapon nobody else has",
-      "time": "hace 6 h",
+      "time": "hace 16 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
     },
     {
-      "title": "Más de 600.000 militares rusos han muerto en Ucrania",
-      "time": "hace 8 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWm1PODhKM3I4OWxEdHZFRmNSNzBMblNyMXB2c0hOWUs1Vlg0a2JrZWtISEtCMXB0Ynd1YjUxWnVxcHhSRG5JQnVRWEVHZVpXanZad3FtNEVJMktJMU45NTg3WVh1U3JSR2ZGOG1MdlVwcFltajBiVWRYbG1rZXNSNzJ2djU3ZkZ1VGNGODFETldTcUk?oc=5"
-    },
-    {
       "title": "Apple's (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around",
-      "time": "hace 10 h",
+      "time": "hace 20 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/"
     },
     {
       "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
-      "time": "hace 10 h",
+      "time": "hace 20 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/"
-    },
-    {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "time": "hace 13 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
-    },
-    {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "time": "hace 14 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
-    },
-    {
-      "title": "Conciertos en CDMX este 5 de diciembre: ¡Snoop Dogg, Caifanes y más llegan a la capital!",
-      "time": "hace 19 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFJXNmpObkRWREItTk5XUjdseFNiUXRTb1FuRVFZNkx4M1FCNTdvTkVzSnUyb3BzUEJ6SnJiUGd0WEs1ODI4RGpTVmpVVGtReF9xNlJqQjkyUEhLWGYzOFJGMlkxOTdnZVFoWC1kNUhZRmVPelk1TmlwM0QxYkhUSko3bXhGUDAtc3ExejFXZ3B1aUNWYmpYRW1SaF8tZm1OeERSVm9aMXpDeXZ1U0JfOE85VVhnVUptb2ZRXy1aUndTa3VOMTJESHhB?oc=5"
     },
     {
       "title": "\"Se te borró la sonrisa...\"; alcaldesa de Valle de Bravo rompe en llanto durante audiencia",
       "time": "hace 1 d",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUxQbmlBalowS2NXeWxlQlh6SXZrc1lPUzJyRGtrbzJrdWd0MjBiamVjWDFKNlM5XzVkanFvWGdTNFZjSW45SEFQcFVqVlRhOEs3Z2VaTE9vaGZpTnp0aTBsRTl0bzVfTUtQb1NvX3BFVnFoOUhhVmRhVU9WTzU2WkdrNUxzbEJRNHVkak02ZjJYVi0ySzh3TmdqUC1MWjhod2VUUW9WaTNGX1Q4WVI4MmZXV3dKaGY5SmNYUkJHejHSAdQBQVVfeXFMTXJ0WXd5TkoxbXBsUFhyYmFyZDFCQzhTdjBRRFo1OXZLYVFKMUlmRk43ekR0TWRfRWxMNmM1d0hRRzBKWnEtWVBoOC1BYy00TEI5YjNnMmY1RndHYXdYZmp6WGhueHV6bFQ5a2Q4YW1NUVVxZFpJbzFfZEFQcVd3OVUwVDZiVHNMQ252bTdSSzlyRVdVU21pd3J1WVFHTzFyVEFRQ1dsbXRxWWVlbE5jTWpvRG9pS2hieWVteUo1cDZHT3RvQVZ0Q1NNOGFyZ2lTMFRWNks?oc=5"
-    },
-    {
-      "title": "Owls in Towels",
-      "time": "hace 1 d",
-      "source": "Hacker News",
-      "link": "https://owlsintowels.org/"
     }
   ],
-  "updated": "2026-12-06 02:58 UTC",
-  "failed": []
+  "updated": "2026-12-06 12:53 UTC",
+  "failed": [
+    {
+      "source": "ADN40",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
