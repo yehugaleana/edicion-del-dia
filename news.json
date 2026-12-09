@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-      "time": "hace 29 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "De Washington a Moscú: ¿un misterioso Boeing aterriza discretamente en Rusia?",
-      "time": "hace 59 min",
+      "title": "35 muertes, 474 detenciones y Latam como la región más peligrosa para periodistas en 2026, según RSF",
+      "time": "hace 2 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261209-por-qu%C3%A9-un-boeing-del-gobierno-estadounidense-viaj%C3%B3-en-secreto-dos-veces-a-rusia"
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf"
     },
     {
-      "title": "Firefox's Free Built-In VPN Comes to iPhone",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/08/firefox-iphone-vpn/"
-    },
-    {
-      "title": "ChatGPT Dots Can Now Have Their Own Email Addresses",
-      "time": "hace 3 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/"
-    },
-    {
-      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-      "time": "hace 3 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
-    },
-    {
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "time": "hace 4 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
-    },
-    {
-      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-      "time": "hace 4 h",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "time": "hace 4 min",
       "source": "The Verge",
-      "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
     },
     {
-      "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-      "time": "hace 6 h",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "time": "hace 4 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "time": "hace 8 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+      "time": "hace 12 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/"
+    },
+    {
+      "title": "This Might Be Your Last Chance to Get the AirPods Pro 3 at $149 With Christmas Delivery",
+      "time": "hace 2 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/09/last-chance-airpods-pro-3/"
+    },
+    {
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "time": "hace 2 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+    },
+    {
+      "title": "Theta. The first foundation model of neural networks",
+      "time": "hace 2 h",
+      "source": "Hacker News",
+      "link": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "time": "hace 2 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+    },
+    {
+      "title": "Apple Store in Hyderabad Opens Tomorrow, Download Special Wallpaper",
+      "time": "hace 2 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/"
+    },
+    {
+      "title": "\"Sería una total pérdida de relevancia para la región\": por qué está en riesgo la oportunidad de que alguien de América Latina lidere la ONU",
+      "time": "hace 5 h",
       "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.com/mundo/articles/cmy492n4j80do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "La ultraderecha de AfD gobierna el estado alemán de Sajonia-Anhalt",
+      "time": "hace 17 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXRGdnY5VklFQkJKZ041c0hqQUt0OHp1cFJHRHpGUDNiNWxCaWVzYS1rS0U4WUs2NGtYNGJhNWtEb2UyZFZUTUFEdUNPYzgxR1hwMXF4UEVhaXg3YmVqRF9jSlJtOVNFTmpxRDdlRU9pRUNPM0tETjhjbVhKOFlveDF3d1lIZE5TUmdERzRWVXpvODBBdzk2UEkteENxNy1MaWswNWZWT2h6WXc?oc=5"
     },
     {
       "title": "Senado, Morena y gobiernos dan 297 mdp a “empresarios” que no sabían que lo son",
-      "time": "hace 6 h",
+      "time": "hace 20 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTVc1N3Y0YkhyMlFIYndQalp4Wkt5Q29MMzBJUHo3cERaUW9wN1RpdkVJTVZFOGNtTEJrN2sxMnp5eXY3OGF6ZnhJWEowaUFVRzJwekRIOVZPUTJCWnNVdllxZm1HUTU2bkNiM3VFTWppaFBBOXV3b3Nsc3ZvTEp6N2RtSkp1YUFER240aUdmZDFldzlmZWVhM0gxdnVibEw1blp1enNoZUh4bFhpRS1TSDc4TGlpMHlOdkoxWXM0YVNnY2ZIeU5ZV1F0MlhidGFwWXBaYldqVEVYeGZCQUZBUkVlWlJXdUM1c0dHVHFzODlMek9yTHRTMkY0OFY1dWRsZzFVQmNZWldtZzBHUlpsLVc4WGI5dVBqSF9j?oc=5"
     },
     {
       "title": "Bloqueos CDMX hoy: ¿Qué calles estarán cerradas por manifestaciones?",
-      "time": "hace 7 h",
+      "time": "hace 22 h",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWg4YUtHQkJKNnp0a09IbDlkZ3ZzODY5M0FDLTJvMEFSWllNSkhLeXU3LUtrUTU3VUI2SGZyX01OODFQbjd0NjV4a3B2SF9PN3FHQ001WWhnbVBzZlJnU0V0VG9iUDhkSHBfbWpocjNWb2xKOENIc1ZYYmpCelZ5dXhucjdobDZDM01ZLXZ3QTNHbFpwSlNvU1hQNFJLQU1veVNkSmtsVDVyNUVhOVE?oc=5"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "time": "hace 9 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Nano Banana 3",
-      "time": "hace 10 h",
-      "source": "Hacker News",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-    },
-    {
-      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "time": "hace 10 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-    },
-    {
-      "title": "La ultraderecha de AfD gobierna el estado alemán de Sajonia-Anhalt",
-      "time": "hace 15 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXRGdnY5VklFQkJKZ041c0hqQUt0OHp1cFJHRHpGUDNiNWxCaWVzYS1rS0U4WUs2NGtYNGJhNWtEb2UyZFZUTUFEdUNPYzgxR1hwMXF4UEVhaXg3YmVqRF9jSlJtOVNFTmpxRDdlRU9pRUNPM0tETjhjbVhKOFlveDF3d1lIZE5TUmdERzRWVXpvODBBdzk2UEkteENxNy1MaWswNWZWT2h6WXc?oc=5"
     }
   ],
-  "updated": "2026-12-09 03:15 UTC",
+  "updated": "2026-12-09 17:38 UTC",
   "failed": []
 }
