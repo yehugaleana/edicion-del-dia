@@ -3,90 +3,95 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "35 muertes, 474 detenciones y Latam como la región más peligrosa para periodistas en 2026, según RSF",
-      "time": "hace 2 min",
+      "title": "Nvidia rebaja el sueldo de Huang a un dólar y reconoce que podría enfrentar sanciones",
+      "time": "hace 56 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf"
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261210-nvidia-rebaja-el-sueldo-de-huang-a-un-d%C3%B3lar-y-advierte-de-investigaciones-y-posibles-sanciones"
     },
     {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "time": "hace 4 min",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-    },
-    {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "time": "hace 4 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "time": "hace 8 min",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "time": "hace 12 min",
+      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "time": "hace 1 h",
       "source": "Wired",
-      "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/"
+      "link": "https://www.wired.com/story/sams-club-coupon/"
     },
     {
-      "title": "This Might Be Your Last Chance to Get the AirPods Pro 3 at $149 With Christmas Delivery",
+      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "time": "hace 1 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/naturepedic-promo-code/"
+    },
+    {
+      "title": "He cubierto la guerra en Ucrania desde el principio… este fue mi momento más aterrador",
       "time": "hace 2 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/09/last-chance-airpods-pro-3/"
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cmglrpn4yp1do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "time": "hace 2 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
-    },
-    {
-      "title": "Theta. The first foundation model of neural networks",
+      "title": "Run iOS 27 as an App on Android",
       "time": "hace 2 h",
       "source": "Hacker News",
-      "link": "https://weightspacelabs.ai/theta/"
+      "link": "https://github.com/tiann/iDroid"
     },
     {
-      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-      "time": "hace 2 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "time": "hace 3 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Apple Store in Hyderabad Opens Tomorrow, Download Special Wallpaper",
-      "time": "hace 2 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/"
-    },
-    {
-      "title": "\"Sería una total pérdida de relevancia para la región\": por qué está en riesgo la oportunidad de que alguien de América Latina lidere la ONU",
+      "title": "Ocho personas mueren y 78 resultan heridas en \"ataque masivo\" de Ucrania en el sur de Rusia",
       "time": "hace 5 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cmy492n4j80do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "La ultraderecha de AfD gobierna el estado alemán de Sajonia-Anhalt",
-      "time": "hace 17 h",
       "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXRGdnY5VklFQkJKZ041c0hqQUt0OHp1cFJHRHpGUDNiNWxCaWVzYS1rS0U4WUs2NGtYNGJhNWtEb2UyZFZUTUFEdUNPYzgxR1hwMXF4UEVhaXg3YmVqRF9jSlJtOVNFTmpxRDdlRU9pRUNPM0tETjhjbVhKOFlveDF3d1lIZE5TUmdERzRWVXpvODBBdzk2UEkteENxNy1MaWswNWZWT2h6WXc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekhwRW1QaWZoNC1wRkpBRVN0bklxV2FqbXNoM0hGV1BESHMtN1VzenR5R0ZwSXBES1FWbUNPU1pGelpSUVFFdTJWRXJpZ2kwTU5ibHFwWXVHc0w4UVZDdS04SW1ZWlhKQTJHa2dDSW50M1d4QlBEV3lxSmswcFY5T1NfN2Q4czZ1MlV4ZUlYSFNhOUtzZmZ2d2930gGaAUFVX3lxTE5ZS3BBWHJJdmwzU1BiWjdHY0VwcTczOTdabElPZTlTX3JmTkh4d0lUanhqMzNheTFyN09Rd0lyM1FiOUtwRG5TR3JOMTJaZTFLYjVYSW00bmN2QzAzVUNNSGVqVk9Sa3FyblhSRlp3R1N4NVNlZTZpWktxeWFCbzJvc21pbUpFa1lKYk53NkVFck5FUGl5S1hGTGc?oc=5"
     },
     {
-      "title": "Senado, Morena y gobiernos dan 297 mdp a “empresarios” que no sabían que lo son",
-      "time": "hace 20 h",
+      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+      "time": "hace 6 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "iOS 27.3 Launches Next Week: Here's What's New",
+      "time": "hace 7 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
+    },
+    {
+      "title": "Apple Gives Inside Look at French iPhone Camera Sensor Lab",
+      "time": "hace 7 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/"
+    },
+    {
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "time": "hace 8 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+    },
+    {
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "time": "hace 9 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+    },
+    {
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "time": "hace 9 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+    },
+    {
+      "title": "Estados Unidos sanciona a funcionarios mexicanos y empresarios ligados al CJNG; incluye a exfuncionarios “corruptos del gobierno”",
+      "time": "hace 12 h",
       "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTVc1N3Y0YkhyMlFIYndQalp4Wkt5Q29MMzBJUHo3cERaUW9wN1RpdkVJTVZFOGNtTEJrN2sxMnp5eXY3OGF6ZnhJWEowaUFVRzJwekRIOVZPUTJCWnNVdllxZm1HUTU2bkNiM3VFTWppaFBBOXV3b3Nsc3ZvTEp6N2RtSkp1YUFER240aUdmZDFldzlmZWVhM0gxdnVibEw1blp1enNoZUh4bFhpRS1TSDc4TGlpMHlOdkoxWXM0YVNnY2ZIeU5ZV1F0MlhidGFwWXBaYldqVEVYeGZCQUZBUkVlWlJXdUM1c0dHVHFzODlMek9yTHRTMkY0OFY1dWRsZzFVQmNZWldtZzBHUlpsLVc4WGI5dVBqSF9j?oc=5"
-    },
-    {
-      "title": "Bloqueos CDMX hoy: ¿Qué calles estarán cerradas por manifestaciones?",
-      "time": "hace 22 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWg4YUtHQkJKNnp0a09IbDlkZ3ZzODY5M0FDLTJvMEFSWllNSkhLeXU3LUtrUTU3VUI2SGZyX01OODFQbjd0NjV4a3B2SF9PN3FHQ001WWhnbVBzZlJnU0V0VG9iUDhkSHBfbWpocjNWb2xKOENIc1ZYYmpCelZ5dXhucjdobDZDM01ZLXZ3QTNHbFpwSlNvU1hQNFJLQU1veVNkSmtsVDVyNUVhOVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3VfeEthU3dDLTh4M09WdE90QU9od242ZGU1ZnNUcjNDYkZOLTBxSHM4MGVVQ29GOVJkdEFzOFl2N1pyU3k5ZWozTkhwVFJQa3BCNmZWT1pFN2diWWdWR1VNRG91bnJ0M1U1eTAyVnhKSEljYjNfU195LU9DTHhOR2JXZ0RrbG92TWNJUzdtazhDNWxEaXE4RDdKYWdhbk51UmptRnh6TkU5aVk4SmxhM2QtYmExVnp5NFlDcFpIYXZjVUZCWm1XN2huaFZRS2NQV1lXd2t2TTMzVTUxVUF4T0JWVlFHUE9JVlAzYUNBb2xNZTV6YW5j0gGLAkFVX3lxTE9RckJ1VDVvRXloc2owRllnTFhWNHlZb01EYVdOMXA0eFBvamdtNDZfaW5mNU8zZHpHZC1RdkJEUGNSUlFqWmVrVVdzejNqTk9rclVQQTUwRllDSk9ZQkdSX0FraHk0dUFmRWVCbERTUHFWWWwzV24xYm16b3JRMXRGWmtHeEhaYnZWeUhMR0pIRkFWdnY1cFNQWS05bDdMVzU4Qy0wZlJ2VHFPVS1uSTRyZGJjYVVWd0R0RVMxUW9hbmEwR0J0ZGxJcVBoQUh6R0w4WXdqSng0OUFPRTN5RlhSdjIzTEpyNDZOLXZiQm00dF90QVlBVlhaOGVBNkV2eGZZUlBvUTFIdWJPWQ?oc=5"
     }
   ],
-  "updated": "2026-12-09 17:38 UTC",
-  "failed": []
+  "updated": "2026-12-10 07:21 UTC",
+  "failed": [
+    {
+      "source": "ADN40",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
