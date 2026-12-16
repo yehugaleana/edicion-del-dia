@@ -3,82 +3,82 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "time": "hace 3 min",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
-    },
-    {
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "time": "hace 55 min",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
-    },
-    {
-      "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
-      "time": "hace 1 h",
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+      "time": "hace 1 min",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/"
+      "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
     },
     {
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "time": "hace 5 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "time": "hace 14 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "time": "hace 35 min",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Marine Le Pen conocerá el resultado de su apelación ante el Supremo francés antes de las presidenciales",
+      "time": "hace 55 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/francia/20261216-marine-le-pen-conocer%C3%A1-el-resultado-de-su-apelaci%C3%B3n-ante-el-supremo-franc%C3%A9s-antes-de-las-presidenciales"
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
       "time": "hace 1 h",
       "source": "Wired",
-      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
     },
     {
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "time": "hace 2 h",
-      "source": "Hacker News",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
-    },
-    {
-      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-      "time": "hace 2 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "AirPods Max 3: Everything to Expect",
-      "time": "hace 4 h",
+      "title": "Apple Releases New Firmware for Beats Solo Buds",
+      "time": "hace 1 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"
+      "link": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/"
     },
     {
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "time": "hace 5 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
-      "time": "hace 8 h",
+      "title": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "time": "hace 2 h",
       "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "time": "hace 2 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "time": "hace 3 h",
+      "source": "Hacker News",
+      "link": "https://annas-archive.gl/"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "time": "hace 3 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
     },
     {
       "title": "El presidente de Brasil tacha de \"inoperante\" el documento final del G20 que se negó a firmar en Florida",
-      "time": "hace 9 h",
+      "time": "hace 17 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWZUWDRBcjZibHluWl9UUXYySW5rc2xNTWpXaVltemdfRlBxaTdHRlVBVkZfcnE4dW04VkZ3VkxITEpyNHhNSGJQbVBkVDFZMWZMcFB3Q0owTGZpRFc4T2lWWVc2eXUxbS1OQnYwZ0pfQjFxNXZaR21OZXd3RG1aZlBQWXVuanEzZENTTE9vY0lZNDJ5NlMtN3hrUdIBmwFBVV95cUxNWE9ENmRwZDB6THNHd2E3THJuUWd5Wm5HX1NoTEE1b09ZbE8zZWoyZWpETGpCNWtCLVpvbmRjbnlHX05TR2k4aGlNWWIweF9MQkcxdktFTW5MSVZEaGtoZFRLM2dFV3hxTHBCeVAxZklXalRvWVB4ajNjUHlsZmozZ3ZTMUcwWnVCTGVONDlvVnp0VzZKclZhQnNzOA?oc=5"
     },
     {
-      "title": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
-      "time": "hace 9 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina"
-    },
-    {
-      "title": "eluniversal plus",
-      "time": "hace 12 h",
+      "title": "Lorenia Valles y la sombra del narcotráfico, escribe Héctor De Mauleón",
+      "time": "hace 1 d",
       "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91S0I1Z0Q1S04tVkJDU1NjaENLdkJsOFpyNzZtMzh2eExGRHdSR2ctT1NoR3dOS0tYbkt5YThVbE53Y1dpcTEzRlA0d2I2dXZLa3gwRmNVMHhGb2lLYlN4b3h3?oc=5"
-    },
-    {
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "time": "hace 13 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFwY0hrZ2MzTzVSOW4tc1NzU1A4eDR1U01rSUdFTF81czFjZi1wNmZmb3gtQlJrWU96RWRXcVp6VzdLX3JaUldrQzEyNU5heHNVbkdoN3dpRmdNdHJXa2JyZzlnUk1qbk1jSkN4T3hHYTZ5ejJ5aTN1SUY5UVJDY0J0bVdNTkVoY0RTcDNNRnpjRTlXLU51NnhXOG9BeHc0ckVF?oc=5"
     },
     {
       "title": "Efemérides 12 octubre: ¿Qué se celebra este día?",
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBLa0FyaFo4U056NGFxcDNRUUE2a3pqcHdCT0thTTVjZDc5Q1dHdlR6ZDI2THQ2SlFBc3pFd0hyR0lJeUxMaENPS3dPM25URzJ0VVRmLXREUlhMRS1zMl9sZ0dLRnp3QkdrcC1qM2Z2dF9GRW42TDFLYXF5bHBjWnI4STdrMkdkLU5PR2RR?oc=5"
     }
   ],
-  "updated": "2026-12-16 13:11 UTC",
+  "updated": "2026-12-16 22:02 UTC",
   "failed": []
 }
