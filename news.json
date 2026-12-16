@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "El G20 de Trump: un protagonismo de Putin, calidez con Xi,, la desmarcada de Lula y la indecisión sobre la IA",
-      "time": "hace 5 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261216-el-g20-de-trump-un-protagonismo-de-putin-calidez-con-xi-la-desmarcada-de-lula-y-la-indecisi%C3%B3n-sobre-la-ia"
-    },
-    {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "time": "hace 47 min",
+      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "time": "hace 3 min",
       "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+      "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on"
     },
     {
-      "title": "An Open Letter and Public Petition to the United States Congress",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "time": "hace 55 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+    },
+    {
+      "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
       "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/"
+    },
+    {
+      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "time": "hace 1 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "time": "hace 2 h",
       "source": "Hacker News",
-      "link": "https://openintelligence.foundation/protect-open-models/"
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
     },
     {
-      "title": "Everything New in iOS 27.4 Beta 1",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/guide/ios-27-4-beta-features/"
+      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+      "time": "hace 2 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Gemini's Mac Computer Use Feature is Now Free",
-      "time": "hace 1 h",
+      "title": "AirPods Max 3: Everything to Expect",
+      "time": "hace 4 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"
+      "link": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"
+    },
+    {
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "time": "hace 5 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
+      "time": "hace 8 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "El presidente de Brasil tacha de \"inoperante\" el documento final del G20 que se negó a firmar en Florida",
+      "time": "hace 9 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWZUWDRBcjZibHluWl9UUXYySW5rc2xNTWpXaVltemdfRlBxaTdHRlVBVkZfcnE4dW04VkZ3VkxITEpyNHhNSGJQbVBkVDFZMWZMcFB3Q0owTGZpRFc4T2lWWVc2eXUxbS1OQnYwZ0pfQjFxNXZaR21OZXd3RG1aZlBQWXVuanEzZENTTE9vY0lZNDJ5NlMtN3hrUdIBmwFBVV95cUxNWE9ENmRwZDB6THNHd2E3THJuUWd5Wm5HX1NoTEE1b09ZbE8zZWoyZWpETGpCNWtCLVpvbmRjbnlHX05TR2k4aGlNWWIweF9MQkcxdktFTW5MSVZEaGtoZFRLM2dFV3hxTHBCeVAxZklXalRvWVB4ajNjUHlsZmozZ3ZTMUcwWnVCTGVONDlvVnp0VzZKclZhQnNzOA?oc=5"
+    },
+    {
+      "title": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+      "time": "hace 9 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina"
+    },
+    {
+      "title": "eluniversal plus",
+      "time": "hace 12 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91S0I1Z0Q1S04tVkJDU1NjaENLdkJsOFpyNzZtMzh2eExGRHdSR2ctT1NoR3dOS0tYbkt5YThVbE53Y1dpcTEzRlA0d2I2dXZLa3gwRmNVMHhGb2lLYlN4b3h3?oc=5"
     },
     {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "time": "hace 2 h",
+      "time": "hace 13 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
     },
     {
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "time": "hace 2 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
-      "time": "hace 3 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-      "time": "hace 3 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "time": "hace 5 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
-    },
-    {
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "time": "hace 6 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
-    },
-    {
-      "title": "Alemania: Gobierno regional de ultraderecha de AfD anuncia oficina de \"remigración\" en Sajonia-Anhalt",
-      "time": "hace 10 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmpaVERmLWJBTDRHNHhGS0YzVXhmTWNRaUhXckRhQm5VUjJRVGhPOUJxclJna2t1RXV1NkNEcUVUa2tQNEJIUXJ5WXV1cFpRanhzVlFnZzBuZExBU1RKeURMTXBBTmstc3RjcWpfcEJ5bGNTd1FhUFBaQTdKdU9EQ1l0UE44Uk44NGt4MUMtME5CWUtBc1dPaHpwZjRkcjZ10gGgAUFVX3lxTE5nQ2pXTHRIM0o0OVRQYVVWRHVpMW15S2pYdlJETklIQ1RsN2kzMjM4UTFNVExnMi03UGI0QjdXVDNTY3ozeTR4dEJONXdwMWZJZXRtenkxS0w3ellMd3BidkdZVE5zOVE3d1psMVNaYTJ1b2lDcS1SMDJZS3NfUmdHakk5SnFvMFdtbk9jdlJHZGNuRDViRFduOVdvVlNUeUQ?oc=5"
-    },
-    {
-      "title": "Lorenia Valles y la sombra del narcotráfico, escribe Héctor De Mauleón",
-      "time": "hace 18 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFwY0hrZ2MzTzVSOW4tc1NzU1A4eDR1U01rSUdFTF81czFjZi1wNmZmb3gtQlJrWU96RWRXcVp6VzdLX3JaUldrQzEyNU5heHNVbkdoN3dpRmdNdHJXa2JyZzlnUk1qbk1jSkN4T3hHYTZ5ejJ5aTN1SUY5UVJDY0J0bVdNTkVoY0RTcDNNRnpjRTlXLU51NnhXOG9BeHc0ckVF?oc=5"
-    },
-    {
       "title": "Efemérides 12 octubre: ¿Qué se celebra este día?",
-      "time": "hace 1891 d",
+      "time": "hace 1892 d",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBLa0FyaFo4U056NGFxcDNRUUE2a3pqcHdCT0thTTVjZDc5Q1dHdlR6ZDI2THQ2SlFBc3pFd0hyR0lJeUxMaENPS3dPM25URzJ0VVRmLXREUlhMRS1zMl9sZ0dLRnp3QkdrcC1qM2Z2dF9GRW42TDFLYXF5bHBjWnI4STdrMkdkLU5PR2RR?oc=5"
     }
   ],
-  "updated": "2026-12-16 01:55 UTC",
+  "updated": "2026-12-16 13:11 UTC",
   "failed": []
 }
