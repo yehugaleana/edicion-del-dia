@@ -3,74 +3,74 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
+      "time": "hace 21 min",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "time": "hace 1 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
+      "time": "hace 2 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "time": "hace 4 h",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "time": "hace 5 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+    },
+    {
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "time": "hace 6 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-      "time": "hace 1 min",
+      "time": "hace 6 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
     },
     {
       "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "time": "hace 5 min",
+      "time": "hace 6 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
     },
     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "time": "hace 14 min",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "time": "hace 35 min",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Marine Le Pen conocerá el resultado de su apelación ante el Supremo francés antes de las presidenciales",
-      "time": "hace 55 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/francia/20261216-marine-le-pen-conocer%C3%A1-el-resultado-de-su-apelaci%C3%B3n-ante-el-supremo-franc%C3%A9s-antes-de-las-presidenciales"
-    },
-    {
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
-      "time": "hace 1 h",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "time": "hace 7 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
     },
     {
-      "title": "Apple Releases New Firmware for Beats Solo Buds",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/"
-    },
-    {
-      "title": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
-      "time": "hace 2 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "time": "hace 2 h",
+      "time": "hace 8 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
     },
     {
-      "title": "The end of Anna's Archive",
-      "time": "hace 3 h",
-      "source": "Hacker News",
-      "link": "https://annas-archive.gl/"
-    },
-    {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "time": "hace 3 h",
+      "time": "hace 9 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
     },
     {
       "title": "El presidente de Brasil tacha de \"inoperante\" el documento final del G20 que se negó a firmar en Florida",
-      "time": "hace 17 h",
+      "time": "hace 1 d",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWZUWDRBcjZibHluWl9UUXYySW5rc2xNTWpXaVltemdfRlBxaTdHRlVBVkZfcnE4dW04VkZ3VkxITEpyNHhNSGJQbVBkVDFZMWZMcFB3Q0owTGZpRFc4T2lWWVc2eXUxbS1OQnYwZ0pfQjFxNXZaR21OZXd3RG1aZlBQWXVuanEzZENTTE9vY0lZNDJ5NlMtN3hrUdIBmwFBVV95cUxNWE9ENmRwZDB6THNHd2E3THJuUWd5Wm5HX1NoTEE1b09ZbE8zZWoyZWpETGpCNWtCLVpvbmRjbnlHX05TR2k4aGlNWWIweF9MQkcxdktFTW5MSVZEaGtoZFRLM2dFV3hxTHBCeVAxZklXalRvWVB4ajNjUHlsZmozZ3ZTMUcwWnVCTGVONDlvVnp0VzZKclZhQnNzOA?oc=5"
     },
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHBLa0FyaFo4U056NGFxcDNRUUE2a3pqcHdCT0thTTVjZDc5Q1dHdlR6ZDI2THQ2SlFBc3pFd0hyR0lJeUxMaENPS3dPM25URzJ0VVRmLXREUlhMRS1zMl9sZ0dLRnp3QkdrcC1qM2Z2dF9GRW42TDFLYXF5bHBjWnI4STdrMkdkLU5PR2RR?oc=5"
     }
   ],
-  "updated": "2026-12-16 22:02 UTC",
+  "updated": "2026-12-17 04:42 UTC",
   "failed": []
 }
