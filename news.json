@@ -3,95 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "time": "hace 7 min",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-    },
-    {
-      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
-      "time": "hace 11 min",
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "time": "hace 36 min",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/"
+      "link": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/"
     },
     {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "time": "hace 33 min",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+      "time": "hace 45 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "time": "hace 37 min",
+      "title": "Informe desde Nueva York: termina quinta audiencia de Maduro y Flores, primera con jueza Torres",
+      "time": "hace 1 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/video/20261217-informe-desde-nueva-york-termina-quinta-audiencia-de-maduro-y-flores-primera-con-jueza-torres"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+    },
+    {
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "time": "hace 1 h",
       "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
     },
     {
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "time": "hace 52 min",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "time": "hace 2 h",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "time": "hace 2 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
+    },
+    {
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "time": "hace 2 h",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/"
+      "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
     },
     {
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "time": "hace 1 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
-    },
-    {
-      "title": "Apple Begins Testing iOS 27.3.1 Update for iPhones",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/"
-    },
-    {
-      "title": "Watch: Key measures in Burnham's 10-year plan",
-      "time": "hace 4 h",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "time": "hace 2 h",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Bill C-22's passage is a generational mistake",
+      "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
+      "time": "hace 4 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
       "time": "hace 4 h",
       "source": "Hacker News",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+      "link": "https://mistral.ai/news/mistral-5/"
     },
     {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "time": "hace 4 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
+      "title": "TikTok, multada con 1.910 millones de euros: la UE sanciona su diseño compulsivo",
       "time": "hace 6 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cqdr18rvx8veo?at_medium=RSS&at_campaign=rss"
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWFWVExrVWd4ZU5QSExCTXl0eFZQOUFDaldEMnNEc0ZPR0hKd2prclY2c2xsT08weWhuN1VxbFVDVWdrWkFfRkYwY1JzNHRpOExGdGRLOExRMTRSY1RwamJHVVBJYUNXY2xMTHFYS0ttTkx1QkxkY2dmQnIzNmZrT190c09QX0l6bmlaNlNFUGF1SkpmN3FQYUx5LW11MnNFMlZLZktsYlXSAagBQVVfeXFMT3B4eTB5NG1ZaXQ5Y1dWdEduZjFPWmcwRmZUSHJtM2ctXzhidDV6VUViLVRTQ1V6emJVMEdpemR6RU9UQWprWHRKUl9TV0F2OS15aksxV3ZBTGxqYTVwV212Zlo4b1FaUVFXbTUtT19XNUlESm9NUUpONUtyRS1XZkFoRVdpb2xuYWhhSWRwZEZWbGVJUTdzZ0dtbmRRNFlFcUJsbF9vWGJl?oc=5"
+    },
+    {
+      "title": "¿Vas a salir a carretera? Estas son las autopistas que debes revisar antes de viajar este jueves.",
+      "time": "hace 10 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmx4aVpIMmNqVGJTQnpkc0NzczducWJBLVpmTVpBZkZRdTdqOXh4akJac21JaTZZdkRCa1lXTFViX3hQX3dfZVZyeEdLVWxQa0R6ZXlyUGE4WHE5cGxiaFFaTHNMNVh6dkdGcU8wa3pfelRVQktVY2oycmwxU21fZjFQZGFxcXlMUEthdE5fU0xaRUthSGpIMU5QVDAya3kwbzF0NUxLR0tKNTRucTRGbmthTHp2dVpiWWk0bGd0alU0cGo4ME43MHprUTdtS2d1NEFn?oc=5"
     },
     {
       "title": "Exfuncionarios confiesan: cómo fabricó AMLO un “caso de corrupción”, escribe Carlos Loret de Mola",
-      "time": "hace 6 h",
+      "time": "hace 11 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWk3azVEeDQ5WU1XRWFTM1ZDNjNocm9kMk11ck5PNmNOSWtrT2s4UEx2dmNDdW5NUlpoNkNtMXFMS0o5Ql9zWnZWS0lZNndzQWdGYl8zUEdqLXVZeXkyN01JQmNVa3hURW15bWlmemhuOUlMVVUtLU9yVlJuV0dSZ3dHc2Q3TlpfdVd3MlVjRHMyQ3Vqdnphdi1GcnpaNldNQjEySmZrbWstcmFFem5mUF9fOUI3bEN5MlZXM2tNVmNmWVE?oc=5"
-    },
-    {
-      "title": "Donalad Trump veta ley de transparencia en el caso Jeffrey Epstein en Estados Unidos",
-      "time": "hace 12 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTVQaTU3NFMyam9rS3VUWm95RzN1UFM5M2NHX2lvUWpmRmdVbThUZGFKNUNUTGFtYU9tbGxlT083T3pwcVJ2VWlYVngycmJhM012dDFNazJfQ1FfYjZyZm5aX3haM1hYMUo5UzdBem1idHlMWHoxU1dTSGJXZmRjaTZuRkV6LUxPQUlaMjVBemduSFVnSUc2aHBINEJpSzTSAZ8BQVVfeXFMTzdfTEljcFZfQVpseXcyd2E2RlVDZDJlejd6X2doMDdyMGh5Q0tKTkI3bURxZUZGSGVUS3dQdmJYVl9wQ1N0R29WR09uMy1jMkVRR1FCc1dzVjQ5SkIwcm1WSXBaVFQzOTZKUmV3MTNOWjlvZTJJbzUxd3dBVVZneHhMdFZLWng3UUJvd0JmajlHZWdmcDBLNURHNU4xSUdB?oc=5"
-    },
-    {
-      "title": "https://www.adn40.mx/arc/outboundfeeds/videos-sitemap-video201809.xml/?outputType=xml",
-      "time": "hace 1 d",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUE3VDREVFptbVlvbnYybEk0akhudVl2Rng2dlk0UklLZ3M1SWQyMDFZVjlRTlB5Vkd4d1loeUhyMTMzQnR6Y0JNZzhjcmtrblVWbHdpU0ViWkI1cGpMb1dOelI2Y0pfTXJ4NUp3cnRPZUlyMTNwVXhncTRCM21FNTlOa0V0N3VwblhOZ0FR?oc=5"
     }
   ],
-  "updated": "2026-12-17 18:49 UTC",
-  "failed": [
-    {
-      "source": "France 24 Español",
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ]
+  "updated": "2026-12-17 23:20 UTC",
+  "failed": []
 }
