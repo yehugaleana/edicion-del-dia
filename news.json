@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
-      "time": "hace 39 min",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/"
+      "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+      "time": "hace 26 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/"
+    },
+    {
+      "title": "Palace statement was 'reasonable', Burnham says",
+      "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "time": "hace 40 min",
+      "time": "hace 3 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
+      "time": "hace 4 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTdfRzRkdU12Sk0yTjJLdWpGRkhNQTZWTFlDMmM1U1ItMW9wbk90WHBwcFpaUXRpczc5ZTIzeXdSemNwWURQWVZWVl85Vk9RemNTZGxsd0RTQmZEeXZZMFlVdmJFb1ZqcFRJU3Zhbm85cWNDNF9QUGI4d0ZxeWhScnNIUzBaaXBmWDZpeW9paVA5Z3FQQ2N1eng3SVFBREJTMFHSAaIBQVVfeXFMTXExcU5uc2Z6aEdZWmg5TTg3TDhfREtaZlp3QW85Y0ViekRMZ0Nxbm4zNi1EaDNXTGwzUTU0bDF0YTNBTE5wbFhYZkhYc2FDTmxIbXh0bXBrbERhVFpBS1FFZ3p5QmNEQ3RMWU1UaEZNdnBlVEZtV3NqbkJ6M25oU2MwOEFPc2lETGd6ZDRxUHRESU9VUlVZZHF0cDVHdDRMWlRR?oc=5"
+    },
+    {
+      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+      "time": "hace 5 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "time": "hace 5 h",
+      "source": "Hacker News",
+      "link": "https://meet.hn"
+    },
+    {
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "time": "hace 7 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/"
+    },
+    {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "time": "hace 1 h",
+      "time": "hace 8 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     },
     {
       "title": "Día Internacional del Migrante: la era de las expulsiones y los retornos sin red",
-      "time": "hace 1 h",
+      "time": "hace 8 h",
       "source": "France 24 Español",
       "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-d%C3%ADa-internacional-del-migrante-la-era-de-las-expulsiones-y-los-retornos-sin-red"
     },
     {
+      "title": "Alcaldesa Marlen Nieto extorsionó a presidenta municipal con 500 mil pesos, acusa la Fiscalía",
+      "time": "hace 8 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb2NYelR1cjVJUFp2eW5KcnJoUFpRYi1pTFZEYTNZeXh1eWpZeEZacWFEdTIxTTluNzhtT1FUVEF4RWpBN0Mxc2FnaWp5RTFsZlpzVWNvRzVaWU5EeEtaRHBvSHpDckR6Q1ZHaDFfVl9LN05LY3kyTFppaEZ0R0JGeVQ2NE5xQy1SYXBNd0VpTi1ELUdvdEtSM04xRXl6Z3FwYnRDWlk1U1dFMk5YVVhydkM0MDFWbGhmX1ZCdm9JakJHOGNKV3VIb3VGRmNMVFZGdkptMDVzMFo3SGl2eDhPMTdxVDNMTWVhU25oN3Fid0FVUnpJeDFGcHYzck7SAZACQVVfeXFMUE1LVUFGY1ZBTnAtWGVHMDloWlRTLVJ0cFhrYjlPcUFpN3lqWEE5T3ptamlrN3M4Rm51S2I5RnJDRFRHWjk5bElHRGhpc0VCN3lmcU1FQ0ZwRU9nS1ZfTWpDVnltVnEtMDdESjAtYXVpSGRGRHdxRXZDUlBYTzdJaUlwM1BEdzU2OFVrMXJkMkJ4dkRYUDBiV1hGdklsVmd1TkV4YVN0bUl6Y1dscWVlSjZCOWkxS096R0o4S3d5ZWxpMzFPNVpyX0VWM20yWjR6Z0hrSjh1bGVLZUhwUzdfbk5TcW5lWFdNRVVhQlE4VzZqRDRmOFF6Sk1HWWh4d2x5amN6NlA2azB2N1BkTzhpc3U?oc=5"
+    },
+    {
       "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
-      "time": "hace 2 h",
+      "time": "hace 9 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
     },
     {
-      "title": "ONU adopta iniciativa de México contra la pena de muerte; propone también cooperación internacional para combatir el narcotráfico",
-      "time": "hace 3 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGVjZ3Q4REFrRkVTaG9LaGhhRkZFRTVwOW1Bb2E5bEIxMzJPRGwtdWJRTFRKMGRNU0Z1MlVoc2gzb25YelBuTWh6TWdMdnNPd2oyUEpKQ2gyZUVULXY3NmhITlNteENoT3BjT09vY3B6cUV5WnY0V0gxV2QxUWV0OGJUOUlGeDhncHJyZFNPT05HVmtzQ1Y3Nnp6cWpDV19yTmZVaHUtZG1QWEh4Um9CcnBSQzZtcV9icUJDVHFoNC15dlB2cHYxNkZpLVFkWV9GTnFhQUItX0F5NmJmZmNManFLX3Rwbm16V2NYRm5WYkM?oc=5"
-    },
-    {
-      "title": "El Senado vota 98 a 1 contra el veto de Trump y la ley Epstein entra en vigor",
-      "time": "hace 3 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTdfRzRkdU12Sk0yTjJLdWpGRkhNQTZWTFlDMmM1U1ItMW9wbk90WHBwcFpaUXRpczc5ZTIzeXdSemNwWURQWVZWVl85Vk9RemNTZGxsd0RTQmZEeXZZMFlVdmJFb1ZqcFRJU3Zhbm85cWNDNF9QUGI4d0ZxeWhScnNIUzBaaXBmWDZpeW9paVA5Z3FQQ2N1eng3SVFBREJTMFHSAaIBQVVfeXFMTXExcU5uc2Z6aEdZWmg5TTg3TDhfREtaZlp3QW85Y0ViekRMZ0Nxbm4zNi1EaDNXTGwzUTU0bDF0YTNBTE5wbFhYZkhYc2FDTmxIbXh0bXBrbERhVFpBS1FFZ3p5QmNEQ3RMWU1UaEZNdnBlVEZtV3NqbkJ6M25oU2MwOEFPc2lETGd6ZDRxUHRESU9VUlVZZHF0cDVHdDRMWlRR?oc=5"
-    },
-    {
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "time": "hace 4 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"
-    },
-    {
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "time": "hace 6 h",
+      "time": "hace 12 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
     },
     {
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "time": "hace 7 h",
+      "time": "hace 13 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
     },
     {
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "time": "hace 7 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
-      "time": "hace 8 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "time": "hace 9 h",
-      "source": "Hacker News",
-      "link": "https://mistral.ai/news/mistral-5/"
-    },
-    {
       "title": "¿Vas a salir a carretera? Estas son las autopistas que debes revisar antes de viajar este jueves.",
-      "time": "hace 14 h",
+      "time": "hace 21 h",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmx4aVpIMmNqVGJTQnpkc0NzczducWJBLVpmTVpBZkZRdTdqOXh4akJac21JaTZZdkRCa1lXTFViX3hQX3dfZVZyeEdLVWxQa0R6ZXlyUGE4WHE5cGxiaFFaTHNMNVh6dkdGcU8wa3pfelRVQktVY2oycmwxU21fZjFQZGFxcXlMUEthdE5fU0xaRUthSGpIMU5QVDAya3kwbzF0NUxLR0tKNTRucTRGbmthTHp2dVpiWWk0bGd0alU0cGo4ME43MHprUTdtS2d1NEFn?oc=5"
     }
   ],
-  "updated": "2026-12-18 03:58 UTC",
+  "updated": "2026-12-18 10:26 UTC",
   "failed": []
 }
