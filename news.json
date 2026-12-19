@@ -3,80 +3,80 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Condenan a un soldado estadounidense que ayudó a capturar a Maduro por apostar por el derrocamiento del exlíder venezolano",
+      "time": "hace 1 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261219-condenan-a-un-soldado-estadounidense-que-ayud%C3%B3-a-capturar-a-maduro-por-apostar-por-el-derrocamiento-del-exl%C3%ADder-venezolano"
+    },
+    {
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "time": "hace 4 h",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "time": "hace 6 min",
+      "time": "hace 4 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     },
     {
+      "title": "Rumania culpa a Rusia de atacar con drones a tres buques cerca de Sulina",
+      "time": "hace 5 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbldXMHRCME1nRTB6dFNWSFpSZHdoQlgxWWpTNGpRMmI4RjV2eFlwVkNxSk1SWGtIZVlFa1ZQNElVR3pabVJ4S3Mtb2l0Um9rQzBPODNONnhTdmtyanZMaWQ5ZW9FYTRDbW9SODM1MHpFcDdWbVdpcFhUYmVtakVUQlkyTGdvdkNxNlc5RDFlUEZQQ1VfbEJ4TEd0UdIBmwFBVV95cUxOSFdPNWlfc04weEkxM1hBZ0JtRDltby1ES1ZaTjc0RHZlbUhZai1EZi1qN295ZWY2c0tLTGhmUDF1Qm1UMGdwRzNyME1TLXFrbVNvcExUVF9BLUxuaThKSUZ2WUtUazYydE1qVy1qZE8zZXo1Zm5KMnFXaHNJQS1ReVRHMXdqQ2NzVDlvbWJXY0c3SkNOdkFjeEJ4MA?oc=5"
+    },
+    {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "time": "hace 44 min",
+      "time": "hace 5 h",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
-      "time": "hace 1 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania"
-    },
-    {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "time": "hace 1 h",
-      "source": "Hacker News",
-      "link": "https://github.com/the-shop/mitnc"
-    },
-    {
       "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
-      "time": "hace 2 h",
+      "time": "hace 7 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/"
     },
     {
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "time": "hace 2 h",
+      "time": "hace 7 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/"
     },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "time": "hace 5 h",
+      "time": "hace 9 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
     },
     {
       "title": "Trump aims to cement lax methane rules for oil and gas",
-      "time": "hace 5 h",
+      "time": "hace 10 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
     {
       "title": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
-      "time": "hace 5 h",
+      "time": "hace 10 h",
       "source": "BBC Mundo",
       "link": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Aumentan a 19 los muertos por naufragio de barcaza en isla italiana de Lampedusa",
-      "time": "hace 6 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd29zR3NXY1lNNmZWX05QSGsyN2pxbXlZSHcwMTdNMC1kSE9KN3NybnRIWnFlb3ZnVzdhYXdlMlc5T0dqcU9YVHQxNXU4TmZNZlFnQkNLR09jdE96QzJ5a1BkcVgwSHlqb2pkbGpRa21CdGx2MVh6SFp0TmltSmk4SldkQnk2UHcxX205TWlMdDU2OW5HZWZLM0l0WVbSAZwBQVVfeXFMTldLUmI4aWM2VzhodVlUUEhPWXhtdnJWbXpNLTlfaVhBbVdpV1NDQUFTWkQwZ2M4YXgyMWhtcGVVUF9Ub1gxNE1xMGVIQ1JjVlJkNjRKNjQ1dTc2RDZ1c193RzhxVG9WSGtxdnRDWE8tMkJ0VmE1UzFSR1N1VDk3cW0yc1dlZDhDa21lU1ZzT1g4NVFmSUJScXRtMTdu?oc=5"
-    },
-    {
       "title": "La obsesión de Batres ya preocupa hasta en Morena, escribe Salvador García Soto",
-      "time": "hace 9 h",
+      "time": "hace 13 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYS1jVnVKZDRlSGlJTGhIN3B4TDlOUmRYOFVPbHg5TGYwbERqQzBuTzl3RGdmZnVOM2tGQlJvd0ZFQUxyLUhwUDdBSlo3NDUtaWQ1T2wwejhzZDgxcXBaMm5UZHBkZnRzaEtCYkdXVXlSRElGaGE4ZHhaWU5RVW9FQUdvdlRCeDA5MVpWeHB1TUtzdmZvMERvR0pjZWN3ODZlOUtPRG9KZHRlMGlTX1VR?oc=5"
     },
     {
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "time": "hace 18 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-    },
-    {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "time": "hace 23 h",
+      "time": "hace 1 d",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
     },
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVmx4aVpIMmNqVGJTQnpkc0NzczducWJBLVpmTVpBZkZRdTdqOXh4akJac21JaTZZdkRCa1lXTFViX3hQX3dfZVZyeEdLVWxQa0R6ZXlyUGE4WHE5cGxiaFFaTHNMNVh6dkdGcU8wa3pfelRVQktVY2oycmwxU21fZjFQZGFxcXlMUEthdE5fU0xaRUthSGpIMU5QVDAya3kwbzF0NUxLR0tKNTRucTRGbmthTHp2dVpiWWk0bGd0alU0cGo4ME43MHprUTdtS2d1NEFn?oc=5"
     }
   ],
-  "updated": "2026-12-19 18:07 UTC",
+  "updated": "2026-12-19 22:46 UTC",
   "failed": []
 }
