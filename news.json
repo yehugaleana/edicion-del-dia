@@ -3,80 +3,80 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Nueva jornada de protestas en Francia con fuerte presencia policial",
+      "title": "TypeScript's new Content Mapper API is a big deal",
       "time": "hace 2 h",
+      "source": "Hacker News",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers"
+    },
+    {
+      "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
+      "time": "hace 5 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "China cancela proyección de la tercera película de 'Dune' por vestuario inspirado en el Dalai Lama",
+      "time": "hace 7 h",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261220-nueva-jornada-de-protestas-en-francia-con-fuerte-presencia-policial"
+      "link": "https://www.france24.com/es/video/20261220-china-cancela-proyecci%C3%B3n-de-la-tercera-pel%C3%ADcula-de-dune-por-vestuario-inspirado-en-el-dalai-lama"
     },
     {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "time": "hace 3 h",
+      "time": "hace 9 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Briefings against King over Lords plan must stop, says No 10",
-      "time": "hace 4 h",
+      "time": "hace 10 h",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "time": "hace 4 h",
-      "source": "Hacker News",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-    },
-    {
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "time": "hace 5 h",
+      "time": "hace 12 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
     },
     {
       "title": "Rumania culpa a Rusia de atacar con drones a tres buques cerca de Sulina",
-      "time": "hace 9 h",
+      "time": "hace 12 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbldXMHRCME1nRTB6dFNWSFpSZHdoQlgxWWpTNGpRMmI4RjV2eFlwVkNxSk1SWGtIZVlFa1ZQNElVR3pabVJ4S3Mtb2l0Um9rQzBPODNONnhTdmtyanZMaWQ5ZW9FYTRDbW9SODM1MHpFcDdWbVdpcFhUYmVtakVUQlkyTGdvdkNxNlc5RDFlUEZQQ1VfbEJ4TEd0UdIBmwFBVV95cUxOSFdPNWlfc04weEkxM1hBZ0JtRDltby1ES1ZaTjc0RHZlbUhZai1EZi1qN295ZWY2c0tLTGhmUDF1Qm1UMGdwRzNyME1TLXFrbVNvcExUVF9BLUxuaThKSUZ2WUtUazYydE1qVy1qZE8zZXo1Zm5KMnFXaHNJQS1ReVRHMXdqQ2NzVDlvbWJXY0c3SkNOdkFjeEJ4MA?oc=5"
     },
     {
       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "time": "hace 9 h",
+      "time": "hace 15 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     },
     {
       "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
-      "time": "hace 12 h",
+      "time": "hace 18 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/"
     },
     {
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "time": "hace 12 h",
+      "time": "hace 18 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/"
     },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "time": "hace 14 h",
+      "time": "hace 20 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
     },
     {
       "title": "Trump aims to cement lax methane rules for oil and gas",
-      "time": "hace 15 h",
+      "time": "hace 21 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
     {
-      "title": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
-      "time": "hace 15 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "La obsesión de Batres ya preocupa hasta en Morena, escribe Salvador García Soto",
-      "time": "hace 18 h",
+      "time": "hace 1 d",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYS1jVnVKZDRlSGlJTGhIN3B4TDlOUmRYOFVPbHg5TGYwbERqQzBuTzl3RGdmZnVOM2tGQlJvd0ZFQUxyLUhwUDdBSlo3NDUtaWQ1T2wwejhzZDgxcXBaMm5UZHBkZnRzaEtCYkdXVXlSRElGaGE4ZHhaWU5RVW9FQUdvdlRCeDA5MVpWeHB1TUtzdmZvMERvR0pjZWN3ODZlOUtPRG9KZHRlMGlTX1VR?oc=5"
     },
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYW5yY3RCY291amJubXRrdWh4YUpSVXVJdlRrSzZCckd4Vl9QemJhUmFxcWxhX1BaSjJZX1RpcHdiaXJPUVN4dVR0Q0Zib0N1VUZxSnpYaVE0bFJHbU1QMzBLdnJzU1pkWGkyck50VklxQWQwWGNicTVsR2p0b2tadTBhcl9IWnRQOEJTcUk4WnVCM1RhamdTQmhnanEtWG5WMVNmUXFocng0enFGWlRDcktpYmRjOVdmbXBSbGJsZVM4LVd0WmZldEp0TEJQaFdiRktCZE93?oc=5"
     }
   ],
-  "updated": "2026-12-20 03:43 UTC",
+  "updated": "2026-12-20 09:55 UTC",
   "failed": []
 }
