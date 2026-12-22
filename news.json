@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Apple Appears to Have Ended iOS 26 Security Updates for iPhones",
+      "time": "hace 1 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "time": "hace 2 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "title": "The MacRumors Show Now Available Ad-Free With Bonus Episodes",
+      "time": "hace 18 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/22/the-macrumors-show-subscriptions/"
+    },
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "time": "hace 45 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "time": "hace 1 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-best-android-tablets/"
+    },
+    {
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
+      "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "time": "hace 7 h",
+      "source": "Hacker News",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
-      "time": "hace 46 min",
+      "time": "hace 8 h",
       "source": "BBC Mundo",
       "link": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "time": "hace 2 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Irán ataca base militar en Kuwait para destruir sistemas antimisiles de EE.UU.",
-      "time": "hace 3 h",
+      "time": "hace 8 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ29WOUxVY1otU3Y4ZDJGOXlwbGM3YWs0Wm01OG9FTmNXOTBsN2M4NGJMNWNQakJNWFU1YjJ0Zzk2UHVYMjFqSUNmdTRzMmJBU094dWdwMkxKblpUVHppUEJUY1FrbWNBczczUDhhSXprSFZaOUpFcFYtc1lKZ3dtQUY1N3k4bmNTZDl4TmJjQWowcmdHZXRlanFULVVBN3o4b1JqVlBRVWfSAagBQVVfeXFMTkp6ZGxISGVBQ3JIT2NjUVBPZGxBYVdTMmhDQUQwNTRpNUJuMmh3b3VBNDVXN2F1bW1FeDdTU3dnbHZyQl9MTnZYdjBBem5rWHNVbDVrSHlYdUdmVnI4R3VEYVpLWW9CZlJtaEM2bnhaZkVhbDdfZ3pNeWlmUUowd29SMG9pbXJXQk8xR25qNlFWQkVNcjk3bHN0SUVicTNLYWZsaWdVWVNV?oc=5"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "time": "hace 4 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "time": "hace 9 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
     },
     {
       "title": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-      "time": "hace 4 h",
+      "time": "hace 12 h",
       "source": "France 24 Español",
       "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio"
     },
     {
-      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
-      "time": "hace 4 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
-    },
-    {
-      "title": "\"I can't give you that tokenizer\"",
-      "time": "hace 6 h",
-      "source": "Hacker News",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "time": "hace 6 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-    },
-    {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "time": "hace 7 h",
+      "time": "hace 15 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
     },
     {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "time": "hace 7 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-    },
-    {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "time": "hace 7 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
-    },
-    {
-      "title": "Apple's 2026 Product of the Year",
-      "time": "hace 8 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year/"
-    },
-    {
       "title": "Trump condiciona fondos a detención de narcopolíticos",
-      "time": "hace 18 h",
+      "time": "hace 1 d",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXpjaklCTlctZmJCQ1ZvOGpVZWpkR2dJR0k1NWtlRnEzSFl3MjFaQlp3QU9YSGJLODRlSDY2SWR4WjU4RUtwTGw1bHdXS1lfNnAzalNwbjR1U0VTY0ZUT0tKbWpCWmo5SEJmYUVKX1FxLTQxeEZHTzJORFRCYnl4NWw4UU5UYzdmV2pBd1JVRFkzcmhzZHo2U2lhVHdtWkNWeGh0S2hMaWNiQVhCQXhWNHVyODc1VW5T0gHMAUFVX3lxTE5paVFBcU8xWXFxSXlyR0QycE1JN1lyOXFvZUx6ZEhXTGZra2lvakMtZS16WW9NMURZdVU5OVd4Wm1pYWVicmZGOEhSWDNYeG9MSTBzOFZYZTkxc3ZSa3lGVWhQZGR4NEV0LU5qTkRwS0dRWDhJd0RpdFI5eUF0N0lNOWlSMDFhSWV4cXpHZmtmdkR4SG9tdEd6R1FHNEJLTkM2blZCcFYxWHlBb3dVSFJLVG5SdmRYSmZrRmpjYUVGUDZJdmdnVE1nM2VkLQ?oc=5"
     },
     {
       "title": "Estaciones y cambios de ruta en el Metro y Metrobús CDMX hoy domingo 20 de diciembre",
-      "time": "hace 1 d",
+      "time": "hace 2 d",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQallvS2hPdEpPTllicldhTkdvaXFwWnBTSWpnNGJLWHdpNXJnRXhPRDl3Qm9vSElBS0hqUmpuMUY3bUpnQnIzNk1oMDFJcGt6dGt4d013ZzRRbndBejRUX29uYlZSQ3pkazdRSGFtOHZIeVpibF9YLW5XMDJZN1pBTlBtdUVoUGJvWEU5ODNqTkxwYUdURXN0ZndiZjJwZi1IdUxsMFc5V2FRRkdzbmpXbnBpalhLTlVaMWk4LWhPVXh3UQ?oc=5"
     }
   ],
-  "updated": "2026-12-22 05:37 UTC",
+  "updated": "2026-12-22 13:30 UTC",
   "failed": []
 }
