@@ -3,94 +3,94 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "time": "hace 1 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"
+      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo's Inner Display",
+      "time": "hace 1 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
     },
     {
-      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-      "time": "hace 3 h",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "time": "hace 14 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
+    },
+    {
+      "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
+      "time": "hace 33 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "time": "hace 59 min",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+    },
+    {
+      "title": "Contaminación en Indonesia: los microplásticos, el enemigo invisible",
+      "time": "hace 1 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/programas/en-foco/20261223-contaminaci%C3%B3n-en-indonesia-los-micropl%C3%A1sticos-el-enemigo-invisible"
+    },
+    {
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+    },
+    {
+      "title": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
+      "time": "hace 2 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "time": "hace 3 h",
       "source": "Hacker News",
-      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+      "link": "https://github.com/erfanzar/inferrex"
     },
     {
-      "title": "AAA confirma muerte de 'Centella'; un grupo de luchadores sufrió un trágico accidente automovilístico",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "time": "hace 4 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYTVHbnYyTjBUbUtUWV95RWx3cU1XcFpOU0ZqaHZMRE1MejV4RFNoaUNfczFIbWdVZ0VLQzhJLUFkMG54VjVWTE1kSTROd1ZFdlhTRFZGaDlyUFVneVhZLU10RnkwYTRQeDlSYUpIWFZKMThjTmNhXzlvMTB3NHJqZC1aRUxVcW9JcEp4VG5uZ3dZYl8weEp3Q0R1TFREMGl6Um4xanE4X2tZdExhb3oyNWlyNlV6RzJEX1libWhTRGdYeVVrNWlrbW1TbUJrcjRxbmZXd1ZWdHpSOVXSAe8BQVVfeXFMTXdEN2Q1UmZYX0hvYW44RjFGcjlvVUQtVTFxdFIzc29fX3pPVHAyTm9TZzJnSjN0dTBYak1pa1AyLUxoV2psSTVEbnRNMEhVWDZrVThrZWhhRmNjWkNmb29qT2ZyekQ3TlFmdGFmU2ZBNXQ2bHVjT1BwNVNnTk5nTzRKdkZQdHVOUkVwTlFrREJzVk4yamlfS29nZXdiMUtrTExPTVV2Y0dFeU9mbzdtcEREOWZxRDdPZUw5VWVUaGVWUXZYQUdqdHFsVl9RbXdoMTd6MFNlZkxyemlXWEZjSGxUaFVqc0dGNUJOZ19zOW8?oc=5"
-    },
-    {
-      "title": "Informe desde Santiago: Fiscalía cita a Anglo American por contaminación en el Río Mapocho",
-      "time": "hace 5 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261223-informe-desde-santiago-fiscal%C3%ADa-cita-a-anglo-american-por-contaminaci%C3%B3n-en-el-r%C3%ADo-mapocho"
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "time": "hace 8 h",
       "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
-      "time": "hace 8 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "time": "hace 9 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-    },
-    {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "time": "hace 9 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-    },
-    {
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "time": "hace 10 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
-    },
-    {
-      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
-      "time": "hace 10 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/"
-    },
-    {
-      "title": "Apple Seeds Revised First Betas of iOS 27.4 and More",
-      "time": "hace 13 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "time": "hace 14 h",
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "time": "hace 5 h",
       "source": "Wired",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+      "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
     },
     {
-      "title": "Estaciones y cambios de ruta en el Metro y Metrobús CDMX hoy domingo 20 de diciembre",
+      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "time": "hace 5 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
+    },
+    {
+      "title": "Corea del Norte amenaza con atacar Japón por el fortalecimiento de su capacidad militar",
+      "time": "hace 16 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlBWQlFpVWRyU1lMV1JYOFNySjdlVWhJX05zRENkOGNrZHlfUUlGM0xXMFZBZFhCQmpDblFZYk5yQ01JbUU5cThSUjdaclRKQTBiaUxod3RIeVdlMTJWYnR2SWZJNWZmSXlpOXJKQWJVODE2VHhGeDQ1emxtZWtLdFJsZTZ6OVllcVNQbU1ZU1FHcUFycXE0YTFFWlRRUXNINjN6eUp6bV_SAagBQVVfeXFMTV93dW4wa0hBdVNHVlRReUtiNVpyZ3pjVDZ3RzN2b0JBaGlEOThtVWl4N1RJX3ZBaTdhdjlZX0p3Nl9IZ0g4TTdsdWpkNjJxWHRjcVRvY0NHdElPZC1LSzB3d3psTVZJZTJpUzZ5MFpqZFBlQTZ6TjhvMTFWMS1xMTRpc0hObWdGTWkxbFYwU1J3OTIyTnFocng1ZVpaXzlfUXEtbm5zOVN5?oc=5"
+    },
+    {
+      "title": "Trump condiciona fondos a detención de narcopolíticos",
       "time": "hace 2 d",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQallvS2hPdEpPTllicldhTkdvaXFwWnBTSWpnNGJLWHdpNXJnRXhPRDl3Qm9vSElBS0hqUmpuMUY3bUpnQnIzNk1oMDFJcGt6dGt4d013ZzRRbndBejRUX29uYlZSQ3pkazdRSGFtOHZIeVpibF9YLW5XMDJZN1pBTlBtdUVoUGJvWEU5ODNqTkxwYUdURXN0ZndiZjJwZi1IdUxsMFc5V2FRRkdzbmpXbnBpalhLTlVaMWk4LWhPVXh3UQ?oc=5"
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXpjaklCTlctZmJCQ1ZvOGpVZWpkR2dJR0k1NWtlRnEzSFl3MjFaQlp3QU9YSGJLODRlSDY2SWR4WjU4RUtwTGw1bHdXS1lfNnAzalNwbjR1U0VTY0ZUT0tKbWpCWmo5SEJmYUVKX1FxLTQxeEZHTzJORFRCYnl4NWw4UU5UYzdmV2pBd1JVRFkzcmhzZHo2U2lhVHdtWkNWeGh0S2hMaWNiQVhCQXhWNHVyODc1VW5T0gHMAUFVX3lxTE5paVFBcU8xWXFxSXlyR0QycE1JN1lyOXFvZUx6ZEhXTGZra2lvakMtZS16WW9NMURZdVU5OVd4Wm1pYWVicmZGOEhSWDNYeG9MSTBzOFZYZTkxc3ZSa3lGVWhQZGR4NEV0LU5qTkRwS0dRWDhJd0RpdFI5eUF0N0lNOWlSMDFhSWV4cXpHZmtmdkR4SG9tdEd6R1FHNEJLTkM2blZCcFYxWHlBb3dVSFJLVG5SdmRYSmZrRmpjYUVGUDZJdmdnVE1nM2VkLQ?oc=5"
     }
   ],
-  "updated": "2026-12-23 08:31 UTC",
+  "updated": "2026-12-23 17:01 UTC",
   "failed": [
     {
-      "source": "DW Español",
+      "source": "ADN40",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ]
