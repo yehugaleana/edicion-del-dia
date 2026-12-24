@@ -3,82 +3,82 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Tragedia por un alud en Perú deja ya más de 50 muertos y 60 desaparecidos",
-      "time": "hace 17 min",
+      "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "time": "hace 12 min",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "A sonnet for another machine",
+      "time": "hace 2 h",
+      "source": "Hacker News",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "title": "Anglo American, la minera que encara la Justicia y la ira en Chile por el desastre ambiental de Mapocho",
+      "time": "hace 2 h",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-tragedia-por-un-alud-en-per%C3%BA-deja-ya-m%C3%A1s-de-50-muertos-y-60-desaparecidos"
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-anglo-american-la-minera-que-encara-la-justicia-y-la-ira-en-chile-por-el-desastre-ambiental-de-mapocho"
     },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-      "time": "hace 43 min",
+      "time": "hace 3 h",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "VIDEO: Captan el momento exacto de la explosión en avenida 608; auto con pirotecnia estalla en pleno tráfico",
+      "time": "hace 4 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOEJEcTNXb2NqZ0dMTkN6ckNfUWFqbE1RYVEtMEFFc2ZVNkdzSk9lc2NjMVZvcDJwZjJYTTI4cE9VeXFVMk1VYXNpQndQRHl3T0tWOGxkVDYyRUNxQW13UVZWMWFYR2xoaGVHYjd0MnRrTEpxRUNkUDJnSTZUOVFURFpoWnU2M1BuWm93aUtCRDhyeC10WHBFS0EtU2FTNVRmSmVuZm01T0dFSGU4R2t1V2VpSGh5ZHFNVXpTdEhEZkROb3BocnpRZkh5dmUxVnZHb01wRzJJU3h5aXVnenFV?oc=5"
+    },
+    {
+      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+      "time": "hace 4 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/"
+    },
+    {
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "time": "hace 46 min",
+      "time": "hace 5 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "title": "Avalancha de lodo en Perú deja 54 muertos y 60 desaparecidos por lluvias de El Niño",
+      "time": "hace 5 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWszRHRybW5UZWVBWndtUmt2SVoxTVotLVhZZ3BMS2tldS1lenZQY3NYcjlUVHc5a1RJOTQ1WWZzSWxDYTN6UEFHZzh3WnkyN05NWm5mT2xxOHNvbTdlT3k0TExsUFRCWUQ0bHRNamQ2cHA4YkpNbkVEZjU2WFczNGJ4SEI2VjdQdFZrVzdkWHB3WWhjNDZrUURUMFdibGJP0gGgAUFVX3lxTE0xUm5rWjVheGlFM3VBN3VkQmhrQXBZTUg2TFpaWDVWQVVPMVptZzQ4c0hpVURvRThndEc0Skltczc4eERQelljV3ZTaGhqeTZVSFVfQzVkcWdQVkhEVExFa1JYUDFaajZLVUVMbnprWmhWd2tJZjBiYnVRTHVITTFaSTdBeXdMYVVsNjlPVVhta082SU5wYXpuSjZQajVWRTY?oc=5"
+    },
+    {
+      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
+      "time": "hace 5 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/"
+    },
+    {
+      "title": "In Memoriam: Clint Eastwood",
+      "time": "hace 5 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+    },
+    {
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "time": "hace 54 min",
+      "time": "hace 7 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
     },
     {
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "time": "hace 1 h",
+      "time": "hace 7 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
     },
     {
-      "title": "Apple TV Show 'Severance' Now Has Playing Cards",
-      "time": "hace 3 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/severance-playing-cards/"
-    },
-    {
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "time": "hace 3 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
-    },
-    {
-      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
-      "time": "hace 3 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
-    },
-    {
-      "title": "Shellvetica",
-      "time": "hace 5 h",
-      "source": "Hacker News",
-      "link": "https://eieio.games/shellvetica/"
-    },
-    {
-      "title": "Partículas PM2.5 dañan la calidad del aire en CDMX hoy, ¿activarán contingencia?",
-      "time": "hace 6 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3YxNkZRdjVHYjFMTVVVYlJXNEIzQ1gtTXJtbWhTSnpjb2xzeC1Wb3U3emZCdWc4X3NnOWsteWtQY1AtMUJlZUZZS0tzdGhuQjhQTTV2Vk5BdnpxNmZOM05ZLWJ4NU43M1FMTUNtd3V1V1BDOG81Z1RITmhiekg5cEtDVlRlRjgzczluUVR5MEVxcFRQQlhOMlhqVW1TZUtYdjlYUUROY1ZMbWYyVXkyM1R1U01Dbjg?oc=5"
-    },
-    {
-      "title": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "time": "hace 8 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "time": "hace 10 h",
+      "time": "hace 16 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
-    },
-    {
-      "title": "El gigante de Hollywood, Clint Eastwood, muere a los 96 años",
-      "time": "hace 20 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUdqMXE1N3p5V0FRWGJzY0FmVXRUemxJT1dfYkE2N3VyYVJrbElXbHJtQUxmLUpRN2FjR3ZCQmF4djR3Z1VCeUxCYzVkSzRhdUVPQi1MNU5fMnFJT3hNM0plYUdWanZVVzN2VldFNGxLbUxqLW1FaklzUTE4dzlRNDRYUkpiTDJrd2JQMnB3ZGswRVNRdU55OG1FUVnSAZwBQVVfeXFMT09ycVdIZTE3Q2Z4VF91aFR0MEREcC1HcnZMUjVxWW9nOVR5enktUHgyV3pIbGR5c05WMDhlb2RNNVI2SFAwdUdGRUE2dmdsVzVRRmFGY05sSm10V3Q4OE55c3FJSzhWMWFSWjM2eExZRmxEd2swVG9sYlg2UGJwdjRVeVZZaUptS0VHTDJpMlpQcEs2ZHA1ZkVNcUx0?oc=5"
     },
     {
       "title": "Trump condiciona fondos a detención de narcopolíticos",
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXpjaklCTlctZmJCQ1ZvOGpVZWpkR2dJR0k1NWtlRnEzSFl3MjFaQlp3QU9YSGJLODRlSDY2SWR4WjU4RUtwTGw1bHdXS1lfNnAzalNwbjR1U0VTY0ZUT0tKbWpCWmo5SEJmYUVKX1FxLTQxeEZHTzJORFRCYnl4NWw4UU5UYzdmV2pBd1JVRFkzcmhzZHo2U2lhVHdtWkNWeGh0S2hMaWNiQVhCQXhWNHVyODc1VW5T0gHMAUFVX3lxTE5paVFBcU8xWXFxSXlyR0QycE1JN1lyOXFvZUx6ZEhXTGZra2lvakMtZS16WW9NMURZdVU5OVd4Wm1pYWVicmZGOEhSWDNYeG9MSTBzOFZYZTkxc3ZSa3lGVWhQZGR4NEV0LU5qTkRwS0dRWDhJd0RpdFI5eUF0N0lNOWlSMDFhSWV4cXpHZmtmdkR4SG9tdEd6R1FHNEJLTkM2blZCcFYxWHlBb3dVSFJLVG5SdmRYSmZrRmpjYUVGUDZJdmdnVE1nM2VkLQ?oc=5"
     }
   ],
-  "updated": "2026-12-23 22:35 UTC",
+  "updated": "2026-12-24 04:55 UTC",
   "failed": []
 }
