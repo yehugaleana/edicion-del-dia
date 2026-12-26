@@ -3,70 +3,70 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
+      "time": "hace 3 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro"
+    },
+    {
+      "title": "Marcha y bloqueos provocarán cierres viales y tráfico en CDMX hoy",
+      "time": "hace 14 min",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTJmTjViRDNJR0RUTk5hdEVtR002SjNKQU9HNU5tTTltT2h4WlJTSG12Vlp3RExZWEdrT3pNOFp5WFVjbFpPZTNFeDRtN2dtdE5uOXl1U2Y4amcwNWpkdHB0MTI0N1BocWNvcUtNRWlYT2xwbzRGYmR4bjY0elRZN0J3S1pUcXpsNUhQUnYtaG54a1VScjZadWxfT2hpWmR1WEhaN2UtSGLSAbwBQVVfeXFMTXhqQ1B3bnJVWWl2U3RmaWZCRENNNkdEZjRtcXBxQ2lqcVdfOUhsVllCMHpWNDY5MFpIX0tJaFVnSjNfVHlrcE9hc2JTWkNSNjc2Xzhoc0syTlVCa2F6UWhEQmg1VVZHWXdpX092aEkxLXJSQXp2bkEyb3JQNGhWLTF3bmpSaGFDRXFWY3ZTR05WMDFQalhGeGtPeXFlQ3h0YmFiNk9XUFBMYl9fQ0ZQWG5Xb2tudG1nVzFSajQ?oc=5"
+    },
+    {
+      "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "time": "hace 2 h",
+      "source": "Hacker News",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "title": "Mexicanas denuncian agresión sexual durante traslado del ICE; reciben asistencia consular",
+      "time": "hace 4 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONmlJbTZ4Yk53ck9aZTBzNXdrWnI4ZFJyM3pCbXNQYWNua0FnMzcyU3hYYmVpYWlXLWxKN3RCb0xPM0FibGZOVGQ3S0JMekUwLVRHZHllVUd2MEdoam52cVVZV014X0tGekN5S3lLY2QteDBFSnY3MDg3QTEzN3NHcThmU1hjWVVKMHNmSFdsem93VTl3SHRNNzJmZUQ0VnVhdDRla1ByR1M2OEFzNV9CMU14UnFCNmxEU1laal9OVDgyanlPWXfSAdoBQVVfeXFMTmZZQkpUU2RCMWd1WjFvRjcxQzlwbE5wWXpMbWxaV2tBck1wTHIzeEUxb0ZWajJub3ZZVHlqVWU4UF9aWTY3LW1lRkgtLUJSdC05Tmo3ZkNHVm9FdUVodnZoTHFIZ0pIcHg5RFdFaHlFdHBpMGpkWVhVR2xoblZtdGVqbExCWG1TUjlUN2tLczJqeHB2QVV0YjJsekFEbzU5SXpua2ZNUVY4b3Z2OTRrWWxfU2FqRG53Sk8tWXRFa2tMQ1JkYkpBZ1A1RVZEdHg5UnhiMXJ1d3NjdUE?oc=5"
+    },
+    {
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+      "time": "hace 4 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/"
+    },
+    {
+      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+      "time": "hace 5 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "time": "hace 27 min",
+      "time": "hace 6 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
     },
     {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "time": "hace 2 h",
-      "source": "Hacker News",
-      "link": "https://github.com/MaxGramser/homeassistant_espscreen"
-    },
-    {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "time": "hace 2 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "How to Collect Christmas Photos From iPhone and Android Users",
-      "time": "hace 3 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/"
-    },
-    {
       "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-      "time": "hace 7 h",
+      "time": "hace 13 h",
       "source": "BBC Mundo",
       "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
-      "time": "hace 9 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/"
-    },
-    {
-      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "time": "hace 9 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
-    },
-    {
-      "title": "Se escuchan explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
-      "time": "hace 12 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlZRZTAxWVJ1TTF6bHhCaG9yeURXRm41LUw3b0h1aGdrbHNBSUY1SlZnUXZMUGR0dm1QQTZ0RlE4YkpQbFNrVjhmU0phM29OdlR2Um53cEdwZ1lhbThNSzlfc3RHdXplbUY1TXBaX0l3RktCeFQwRW5INzBsNDZUMzZUM1F6YVNfUWtWb0R5VmtyM3VEaWJ6V1NCQzRJMkZ00gGgAUFVX3lxTFBiZS1KemxNYTNJbHE0X01pNVVOSWJIblVEUjlqbVhOSE5fVFp6R2Q1SGRZLW1BYWxpaTc5VVQwbjR2WWUtendoMnBCMldSTjVCLWpFN2FOWm95RDlrX3lHVVZoZjcwNW5jSmlQZnZkdXNNREQyNER5YXZJQVpzM1lWT1R2TTFIV1FiVF9xLXdHZ3B0LVkzbjNTUEFhZDRhenQ?oc=5"
-    },
-    {
       "title": "German voice actors who fear being dubbed out of existence by AI",
-      "time": "hace 12 h",
+      "time": "hace 18 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Jóvenes lanzan pirotecnia por Navidad y provocan incendio en León, Guanajuato",
-      "time": "hace 13 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbHpKb1h3TlVPd3VHQnZ1dTl5TjdOQnp4ZnlINHdIaU1ORzRYWW1uVWFMMlpkR3piNU1DRjVlNjdQQzdKSUxXUGxZZVJfU3d1WXJxd2RXSG9ra01EbTJhOGM3ZmRmdjlWbUxyRW00WXZLRkZ1WlZEUmxuQkQtZF94RWcycDZldG45Tnlna3RwNzEyUEF2TkQyenJwdlJHaGZvZmowdHBUMkc4aUpSXzlFM3paeHFTS3ozaGpwV3V3bzBMQ0s4TFZoRnAtVnUtREItYUFQOUNOQmdtclZpdDhxLVI5LXhFazlQTGNN0gH_AUFVX3lxTFB0UUZMUnBFeHMyY0VDMVhEY1NHVURub0V2NXA0N1dnTFJnRkZmcGlHQUZ5aW9IYy02ZndKYWIyWVFla2Q3czk1UEstODFxVjREd2xqelpMaDk0bHRrN2kxNUQxWWo0MURJaW5DeklvOVcyTm4ydzFnOE5vekdvazh0WGdNdUNOM2RpdEpJUlU0THRFTG1pcFVlUzFiOUwzeC1BTHozMFdjdU51WEs5QmFGM2FaYXotR1VNQUc1bXNMRmpKSkNwN2xzZnBBMlVtUjlsekNCVUtqNXExekhtM0xWNlFvQ0xLQ2w5dmEwZzduUjZJdXpiWlVsX20xMnBaUQ?oc=5"
-    },
-    {
-      "title": "Licencia permanente en Morelos: costos, requisitos y pasos para tramitarla este 2027",
-      "time": "hace 13 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnRRUVktQ0hodXlCVW5xQ2E3MGRleEFMLWtsdk9keHN5T0dGNXNmam9lR2FjY2RSeTNBdWRRV2VIUTFSWVJLbU9nTlNCcHdmWnJhX2J0YUpFY01GRkU0Q1hyRVppQnM2QVF5YjcxNEZDV1Ewd290UFpmSUcxQlNYaHFpbEZSS3ZmNEpaX2lPR0JOWjdNaG1tRWw4ZklEMGV5QkhWRUJRd2RCV2lvUVJicjZvTHdXZ1h4VG5YWFdIQm5odw?oc=5"
+      "title": "Sube a 73 cifra de muertos en Perú por avalancha de lodo tras intensas lluvias",
+      "time": "hace 23 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUw4UkJNTnhTbzlrX2hqOTBVdkNUVm1LMWdhVUVkLU9lektBeXA1VVppVzFaaW5QVU9MQVVBeWU0Qjc4U1NCSkFCNk84R1NfMGp2bmozOEV1Rkxrc2Myb29MZ2FBMjdvZGNZYWs5OHAzc3FXOGZIelNvd21SbmxNRnItNlRVVldvVkxQYXNBaTgwWjhVaWMzUDlB0gGaAUFVX3lxTE1pWGxFLVRSei1RVXkyNmJqTEJWaTNpNnktRVRrb0UzZENvYlR4OGo1UnFDaDlRZGYyaDA2Wk9jMFBtaWQyRFNnMHNIYTFzT1JBTGpKVTBBcGQxQ0dldGV5OVh0X0tDNktnTThic1haemhfaVVOamFGNzlsTGdINDByY3FwT1Y0SWFLV2x0RVN4OXB0ZGdpVGZvclE?oc=5"
     },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -81,12 +81,12 @@
       "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
     },
     {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
       "time": "hace 2 d",
       "source": "The Verge",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
     }
   ],
-  "updated": "2026-12-26 12:27 UTC",
+  "updated": "2026-12-26 18:38 UTC",
   "failed": []
 }
