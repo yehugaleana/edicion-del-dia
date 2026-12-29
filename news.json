@@ -3,95 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "time": "hace 24 min",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "title": "EE. UU. justifica ataque contra Cuba como una medida de \"seguridad nacional\"",
+      "time": "hace 23 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/video/20261229-ee-uu-justifica-ataque-contra-cuba-como-una-medida-de-seguridad-nacional"
     },
     {
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "time": "hace 24 min",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+      "title": "Fallece la esposa de Julián Quiñones; Al-Qadisiya manda condolencias al delantero mexicano",
+      "time": "hace 2 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWNBeFc4eXRJdy1aV1M2T2s5QWNraHFuS1pPNldxNFg0ZzFKcDlLbEpOVTNEYm8wdC1qdlc1S1VNYWRhbHJrR3BiYlBBMTRHb2FXTUtaNnBvVGdRMGFZeHJLODUzbE02NEEzdlZZZEd0ZDRHNE9OVXpScTNRVzVfdlRTYUNOS3VfU1NYMDdaR0JkNHZrUXhCR1hFdVM1UFkyMC1faDAzb2ZnWkVWaGV3SGhCUlFJdi12VVJYSkhTdGdPclRiekZNNjBB0gHeAUFVX3lxTFA4ZW9idVZmQVJOcmEyLXltYm9aTjdlR1ZuN2VLZDAwSGV4amNHR1hIS0pEX2RPU0RTc3Fxd3VHd01jcTFzOWlGbFBicFJYSFVYbkdmUWNOTTRPMjFfdllkWkkxRjRhNnZOZ0Z5RHNPaWplVTduaFk2X1dsQ24zbGdqRTlUQS13VDgwQTFhZGNBSHZBeFJKZ1MtM1pFbkg3bWtjVlJXZFFsc2g4XzZoakRMRVpLS2F2ZmtqWUI3SlRaNkVRSktVaV9ZQjB4YTVyNzRfbTN3Znl1VC1uaUVqQQ?oc=5"
     },
     {
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "time": "hace 59 min",
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "time": "hace 2 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/"
+      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
     },
     {
-      "title": "What we know so far about US attack on Cuba",
-      "time": "hace 1 h",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "time": "hace 3 h",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "time": "hace 1 h",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "time": "hace 3 h",
       "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
     },
     {
-      "title": "OpenSSH 10.7 Released",
-      "time": "hace 1 h",
-      "source": "Hacker News",
-      "link": "https://www.openssh.org/releasenotes.html"
-    },
-    {
-      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
       "time": "hace 3 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/"
-    },
-    {
-      "title": "The 6 Best Laptops for Battery Life",
-      "time": "hace 3 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/best-laptops-for-battery-life/"
-    },
-    {
-      "title": "Primeras imágenes del ataque de precisión de Estados Unidos contra Cuba",
-      "time": "hace 3 h",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZENtNmw4ZzVaQ3M1VWlaMEh0NjYzNk0ydmRvREJFZ2pQTjQwNTBaR1RfNHdqNjA4d1NtdGpQa2UxbkdDdFpfQmNfNlhoYTRmVm1PNlRnUktPRUVvNC1wU0ZxRThxNjFYdW1HYzgyeFdjNUZZU2N5VEdYcTFZc01oSXM3ZmNXSXFGSjhXUVVTZjhwOThnWFk4cnA2ZDJRUEE0aVZPTmJRMUZZcEpGX29HaThuSFZLZw?oc=5"
-    },
-    {
-      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-      "time": "hace 6 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/"
+      "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/"
+    },
+    {
+      "title": "Time to DeClaude",
+      "time": "hace 3 h",
+      "source": "Hacker News",
+      "link": "https://de-claude.net/"
+    },
+    {
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "time": "hace 4 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/"
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "time": "hace 4 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
     },
     {
       "title": "Donald Trump: Cuba había creado una \"amenaza mortal\" que Estados Unidos no podía tolerar",
-      "time": "hace 7 h",
+      "time": "hace 6 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUEySVF4TVBRa05TOGlDakFzVGdsYlVXWEtDS2JDcVpETi12M1BXemMtTXFFbFlyRWZzNkRJbjNwdkdIeUV2QUNMclJ3eTFkcU5HcVpteXBKcFhVZFdlUnNXbHlfdGtsVUJ6aHJrTDBqMmpLUkFuN3BCbWtzRklZVkd6czZOenFMaXltdXhmQVZ2OXFRZnZIS3QxSmYtemdlUmwyUXFsOVNIQUN0R1E?oc=5"
     },
     {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "time": "hace 7 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
+    },
+    {
+      "title": "Cuba, la advertencia para México: hambre, apagones y represión bajo el régimen",
+      "time": "hace 12 h",
+      "source": "ADN40",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmFBRV9tTlFBbF9OdW9vTFBKcHI0OE4wRFdmZVk4Y1U1UmhXT0ZNTUJDQ2pmUFQzVlFJenhRZ1pKQl9DRlJzOHFWamNXLW1oeklHbC1sQWY3OWN6VThlQkxkcDVOVGdzZWFpNkl2UEgwTWxnQjJzNlNqMDZ2TWM4NlIxY3AyYUFZYjZSWnMzMlZjOU95aDFOeGZnaVJtaTJkTTFpN1AwcXdxaE5OWWNxRDlSRVpIZ0thQ0VCTGNYMA?oc=5"
+    },
+    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "time": "hace 11 h",
+      "time": "hace 20 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "AMLO reaparece en redes y envía mensaje a Trump; pide evitar una invasión a Cuba y apostar por el diálogo y la paz",
-      "time": "hace 15 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2VGY2pJc2VzUkNpeGtIUGtXeFdZOGRoTzZxN3hkeUlxWUlWMFByRzdHaVN1QTJoSXF1ZDRRdWVNemFTcWwwT29WWGJGczI3ZkVPYmc0M01aOWVrNWpCb1VsQkpKWHNfeXpPMDJpZzZicXQ3Znhya3dQeHdHSHBNV2pxdkxsdmRNMDdzc3g4UzdyUk5KU1VhR1JDLVJENzhINFgxV0JLUWxfanJLSWo0bFdRMDBBOHQ5MEhzMjhPRDYyUHJXTW9tVWd6b0dBM0hrNWIzdDBmSTgyOFVibHlWaG4zeW5kZ0E?oc=5"
-    },
-    {
-      "title": "Trump acusa a La Habana de tener un programa encubierto de armas \"increíblemente sofisticado\" y amenaza con más acciones",
+      "title": "Trump deja la puerta abierta a nuevos ataques y Cuba dice que no negociará bajo presión",
       "time": "",
       "source": "BBC Mundo",
       "link": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss"
     }
   ],
-  "updated": "2026-12-28 15:37 UTC",
-  "failed": [
-    {
-      "source": "France 24 Español",
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ]
+  "updated": "2026-12-29 00:27 UTC",
+  "failed": []
 }
