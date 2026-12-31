@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "time": "hace 16 min",
+      "title": "Apple TV's Second-Largest Market Gets New Local-Content Rules",
+      "time": "hace 22 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules/"
+    },
+    {
+      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+      "time": "hace 26 min",
+      "source": "Wired",
+      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/"
+    },
+    {
+      "title": "Apple Discontinued These Products This Year",
+      "time": "hace 55 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/apple-discontinued-products-in-2026/"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "time": "hace 3 h",
+      "source": "Hacker News",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "time": "hace 4 h",
       "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Cuba detiene y acosa a disidentes tras el ataque de EE. UU., según grupos de derechos humanos",
-      "time": "hace 45 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-cuba-detiene-y-acosa-a-disidentes-tras-el-ataque-de-ee-uu-seg%C3%BAn-grupos-de-derechos-humanos"
-    },
-    {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "time": "hace 2 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+      "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+      "time": "hace 6 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "The EPA won’t pull the plug on its online archive just yet",
-      "time": "hace 3 h",
+      "time": "hace 7 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "time": "hace 3 h",
-      "source": "Hacker News",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions"
+      "title": "\"Si México no se ocupa de su territorio, nosotros nos encargaremos\", dice zar antidrogas de EU",
+      "time": "hace 9 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTZ5cGFjaU9PbFphYmNVOE1RRzdGRDNkWnlwWmp6VjJiV01yMTN4ZVpoc0VlRU1pb0JBSE1BR3JhQTVfNU9uMDBUWjVTQWZFNzM1YjlydXJ1S2lHclg1dUdBbUZCLVhkWHRORUFqV3NiZlVUMUVjYmVyYnVscW9HY0g4TTN5SVViMHRHVmJtRFI1QkpzT0IxS0lOcHIzYThNV3hhVXpFNkZMS24tQTZTS043ZHctcEFJZ3piM2dMaXpBQUNoVE1WRldlQlJHZW0zcmd1dmUxbDZUclFvZ0V5QUpRcHRFVHNMQThkUTBORjkyVHM?oc=5"
     },
     {
-      "title": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-      "time": "hace 3 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+      "title": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
+      "time": "hace 10 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump"
     },
     {
-      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
-      "time": "hace 4 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+      "title": "Hallan muerta a una fotoperiodista que estaba desaparecida en México",
+      "time": "hace 11 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHRZWENaQjB1Tk9MUlR0NnNBRWdaa2FsYWxNRXZYamJsMC1fX1g3cGcxVlUxTzJJWE1PcS10djZ4V2dlN2FmeWVNTXNLMkE0aHA0cVhmeTdMNXNWTFVTYk5GZE9nOF9UOVcxeHRaVVk4alZBR0xOZjB1Y0dIUENDU0JkQ3RWRnZBbnZ0cF9PLTRlZjVCUENJVV9UTdIBmwFBVV95cUxNRnlqTGpRSTgyN1RuSXVERjlycm9oV3BDUFZ5QUo1QkFVa3ZJLXRXVUFTQ2djbXFvaTdWMFROMmNnaGFIN3RxY2s4c1RGVXQtTlIwMFJFc3JpNDJlbWx0TnljcjY1LXM1cTQ1a1hYelJsamRPTmRXMUhUQW1MUTlKcXRkM09RelBMSmJER3hwenpMT3NTYnZBSXVwYw?oc=5"
     },
     {
-      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-      "time": "hace 4 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/"
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "time": "hace 11 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "time": "hace 5 h",
+      "time": "hace 14 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
     },
     {
       "title": "The Trump Administration doesn't have a science policy; it has four",
-      "time": "hace 5 h",
+      "time": "hace 15 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
     },
     {
-      "title": "No hay vacuna: por MERS-Cov: Salud emite aviso preventivo a mexicanos que viajen a China",
-      "time": "hace 6 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdmpkLW53T2drWXdlSmtreGRQeE9lMlBLSDAtSFd6ZzRCeVpFdWx2MnY4MzdlUENia21TUGVXdXRJZTFHWjJLaGduUnhZcjN3WnU4aGxTNEJrNkJNZTFRSnJMc1BZRnM1ajRnU0xxZGVnM0xYc0d0bzhubkFWMTlFeDIwUENjTkJneWVWSjdVZFV3eTFnZVFwdUQ3WjNBU3p6YUZ0WEw1RW5FUURkVTlrSXlqanB3SXU5VDBsc2l6QnpDRllGY2FMSFhWUU1QXy1FS25xTF9BckZoYmJkSDlMX0hnSmY0XzVGOFVnYk130gGCAkFVX3lxTE9GLURULVNIdDdib0dNV3NVSU5Qb3o3bm1KbmJGMk9vb2dRWmswbDFjcEdpbWlPcXVDSW5kamluSktNT3MwaXZZQ0U3MkNBSC0zZS1wWXY0SWZ4a3FIUHhONnRWVVRGSk9EOURGQ1h4MFk4R3JjbGNVVmdpS0owa3lBNldZSEhUY3hTOGwxdlAwLXd5TkgydVFtQXZFTm1KbGtNaWJVTGlUUFhYYWh1Q01KQnJ2Z1pJV1hzVVVXQlBlTkhnRVhJV2F2ZHhjSU90TUNDN3dwX3B4Vkoyb1pxS1RUcUQtbkNuYmZnRHBweVNDMl9rS2pGYllMTWJwcjdzSFF1Zw?oc=5"
-    },
-    {
-      "title": "Trump habló con Putin y tiene la \"firme impresión\" de que quiere poner fin a la guerra en Ucrania",
-      "time": "hace 9 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmY1Y2FuNlhhSS1CeWlYczYtbVF4SF9naWV1Y0oyR05IcWtQQlNWVzVFX21iTVY5eUotMGstTWRlNF9QVjNLZHh0V3JDSzRDNkplbjFlS0stNGhRUWV1djdiaVlTWVpYbU9uSWZyU2NuS2hXa0tCdGpiM2luZmdaM1NnYW8xR195YllqZFI0Q0JhX0paX2tCUTBEWE9jeXFuQXI2dVpOdlDSAagBQVVfeXFMTVpVTFpQRHpYbmpEbHEtS2tqVjlfcE13VE9kcHE1Tk5adzhjYUxhWmM2Y1F4Wm1xLXNvUWV3TDM3ODVZWmVVNWpMTEE4M1g3SmJBVHRTLVJNbW96RkgwV01BMVgzXzBCanBxSFYtS1FuMFJLdmR1eFNZN1F0S3NrVWM2cWRvRThUTGwtZFh1MU91SEliWVFDbGVielZzb0VlV0N5TDM0Rk5q?oc=5"
-    },
-    {
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "time": "hace 14 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/"
-    },
-    {
       "title": "Explosión de pirotecnia en avenida 608 ya suma 3 muertos; fallece otro hombre",
-      "time": "hace 23 h",
+      "time": "hace 1 d",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2026-12-31 02:09 UTC",
+  "updated": "2026-12-31 11:56 UTC",
   "failed": []
 }
