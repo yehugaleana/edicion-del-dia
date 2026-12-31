@@ -3,82 +3,82 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Apple TV's Second-Largest Market Gets New Local-Content Rules",
-      "time": "hace 22 min",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules/"
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "time": "hace 10 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
     },
     {
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "time": "hace 26 min",
+      "title": "🔴 En directo: Emmanuel Macron pronuncia su último discurso de Año Nuevo como presidente de Francia",
+      "time": "hace 34 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia"
+    },
+    {
+      "title": "What's on Your Apple Wish List for 2027?",
+      "time": "hace 38 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/guide/2027-apple-wishlist/"
+    },
+    {
+      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/"
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "time": "hace 6 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+    },
+    {
+      "title": "The best cars Ars Technica drove in 2026",
+      "time": "hace 7 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+    },
+    {
+      "title": "6 App Settings I Changed for a Better New Year",
+      "time": "hace 7 h",
       "source": "Wired",
-      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/"
+      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
     },
     {
-      "title": "Apple Discontinued These Products This Year",
-      "time": "hace 55 min",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/apple-discontinued-products-in-2026/"
+      "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
+      "time": "hace 9 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Claude Sift Beacon Evidence",
-      "time": "hace 3 h",
+      "time": "hace 10 h",
       "source": "Hacker News",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
+      "title": "Vicente Fernández Jr., la nueva cara de MC",
+      "time": "hace 11 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1VhTE02S3RwUHgzMDVLSTliT0VPX1M4dEdZQlRGQ3cyeklWMjRLSi1CRFJ5cVRjeDIyVG1pNER2RFBGd25TYXVBR0JuRzZQZ21yeE1tYjZLc0NMMmo5YmVvckl2V1JPbnlJUUIyTDhqaGhuaEltSU51eW1MWHNWb1NtUVViY2tvTDJJTWpzc21WR0M5aTFSVA?oc=5"
+    },
+    {
       "title": "Trump signs legislation to ban Chinese cars from US market",
-      "time": "hace 4 h",
+      "time": "hace 12 h",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-      "time": "hace 6 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "time": "hace 7 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-    },
-    {
-      "title": "\"Si México no se ocupa de su territorio, nosotros nos encargaremos\", dice zar antidrogas de EU",
-      "time": "hace 9 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTZ5cGFjaU9PbFphYmNVOE1RRzdGRDNkWnlwWmp6VjJiV01yMTN4ZVpoc0VlRU1pb0JBSE1BR3JhQTVfNU9uMDBUWjVTQWZFNzM1YjlydXJ1S2lHclg1dUdBbUZCLVhkWHRORUFqV3NiZlVUMUVjYmVyYnVscW9HY0g4TTN5SVViMHRHVmJtRFI1QkpzT0IxS0lOcHIzYThNV3hhVXpFNkZMS24tQTZTS043ZHctcEFJZ3piM2dMaXpBQUNoVE1WRldlQlJHZW0zcmd1dmUxbDZUclFvZ0V5QUpRcHRFVHNMQThkUTBORjkyVHM?oc=5"
-    },
-    {
-      "title": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
-      "time": "hace 10 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump"
-    },
-    {
       "title": "Hallan muerta a una fotoperiodista que estaba desaparecida en México",
-      "time": "hace 11 h",
+      "time": "hace 19 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHRZWENaQjB1Tk9MUlR0NnNBRWdaa2FsYWxNRXZYamJsMC1fX1g3cGcxVlUxTzJJWE1PcS10djZ4V2dlN2FmeWVNTXNLMkE0aHA0cVhmeTdMNXNWTFVTYk5GZE9nOF9UOVcxeHRaVVk4alZBR0xOZjB1Y0dIUENDU0JkQ3RWRnZBbnZ0cF9PLTRlZjVCUENJVV9UTdIBmwFBVV95cUxNRnlqTGpRSTgyN1RuSXVERjlycm9oV3BDUFZ5QUo1QkFVa3ZJLXRXVUFTQ2djbXFvaTdWMFROMmNnaGFIN3RxY2s4c1RGVXQtTlIwMFJFc3JpNDJlbWx0TnljcjY1LXM1cTQ1a1hYelJsamRPTmRXMUhUQW1MUTlKcXRkM09RelBMSmJER3hwenpMT3NTYnZBSXVwYw?oc=5"
-    },
-    {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "time": "hace 11 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "time": "hace 14 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
-    },
-    {
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "time": "hace 15 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
     },
     {
       "title": "Explosión de pirotecnia en avenida 608 ya suma 3 muertos; fallece otro hombre",
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2026-12-31 11:56 UTC",
+  "updated": "2026-12-31 19:35 UTC",
   "failed": []
 }
