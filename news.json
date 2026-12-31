@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "time": "hace 16 min",
+      "source": "BBC Tech",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Cuba detiene y acosa a disidentes tras el ataque de EE. UU., según grupos de derechos humanos",
+      "time": "hace 45 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-cuba-detiene-y-acosa-a-disidentes-tras-el-ataque-de-ee-uu-seg%C3%BAn-grupos-de-derechos-humanos"
+    },
+    {
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "time": "hace 2 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "time": "hace 3 h",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "time": "hace 3 h",
+      "source": "Hacker News",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "title": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+      "time": "hace 3 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+      "time": "hace 4 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+    },
+    {
+      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+      "time": "hace 4 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "time": "hace 5 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
+    },
+    {
       "title": "The Trump Administration doesn't have a science policy; it has four",
-      "time": "hace 20 min",
+      "time": "hace 5 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
     },
     {
-      "title": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
-      "time": "hace 41 min",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu"
-    },
-    {
-      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
-      "time": "hace 1 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/"
-    },
-    {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "time": "hace 2 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "time": "hace 2 h",
-      "source": "BBC Tech",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-      "time": "hace 3 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "time": "hace 3 h",
-      "source": "Hacker News",
-      "link": "https://ladybird.org/posts/windows-alpha/"
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "time": "hace 4 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+      "title": "No hay vacuna: por MERS-Cov: Salud emite aviso preventivo a mexicanos que viajen a China",
+      "time": "hace 6 h",
+      "source": "El Universal",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdmpkLW53T2drWXdlSmtreGRQeE9lMlBLSDAtSFd6ZzRCeVpFdWx2MnY4MzdlUENia21TUGVXdXRJZTFHWjJLaGduUnhZcjN3WnU4aGxTNEJrNkJNZTFRSnJMc1BZRnM1ajRnU0xxZGVnM0xYc0d0bzhubkFWMTlFeDIwUENjTkJneWVWSjdVZFV3eTFnZVFwdUQ3WjNBU3p6YUZ0WEw1RW5FUURkVTlrSXlqanB3SXU5VDBsc2l6QnpDRllGY2FMSFhWUU1QXy1FS25xTF9BckZoYmJkSDlMX0hnSmY0XzVGOFVnYk130gGCAkFVX3lxTE9GLURULVNIdDdib0dNV3NVSU5Qb3o3bm1KbmJGMk9vb2dRWmswbDFjcEdpbWlPcXVDSW5kamluSktNT3MwaXZZQ0U3MkNBSC0zZS1wWXY0SWZ4a3FIUHhONnRWVVRGSk9EOURGQ1h4MFk4R3JjbGNVVmdpS0owa3lBNldZSEhUY3hTOGwxdlAwLXd5TkgydVFtQXZFTm1KbGtNaWJVTGlUUFhYYWh1Q01KQnJ2Z1pJV1hzVVVXQlBlTkhnRVhJV2F2ZHhjSU90TUNDN3dwX3B4Vkoyb1pxS1RUcUQtbkNuYmZnRHBweVNDMl9rS2pGYllMTWJwcjdzSFF1Zw?oc=5"
     },
     {
       "title": "Trump habló con Putin y tiene la \"firme impresión\" de que quiere poner fin a la guerra en Ucrania",
-      "time": "hace 4 h",
+      "time": "hace 9 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmY1Y2FuNlhhSS1CeWlYczYtbVF4SF9naWV1Y0oyR05IcWtQQlNWVzVFX21iTVY5eUotMGstTWRlNF9QVjNLZHh0V3JDSzRDNkplbjFlS0stNGhRUWV1djdiaVlTWVpYbU9uSWZyU2NuS2hXa0tCdGpiM2luZmdaM1NnYW8xR195YllqZFI0Q0JhX0paX2tCUTBEWE9jeXFuQXI2dVpOdlDSAagBQVVfeXFMTVpVTFpQRHpYbmpEbHEtS2tqVjlfcE13VE9kcHE1Tk5adzhjYUxhWmM2Y1F4Wm1xLXNvUWV3TDM3ODVZWmVVNWpMTEE4M1g3SmJBVHRTLVJNbW96RkgwV01BMVgzXzBCanBxSFYtS1FuMFJLdmR1eFNZN1F0S3NrVWM2cWRvRThUTGwtZFh1MU91SEliWVFDbGVielZzb0VlV0N5TDM0Rk5q?oc=5"
     },
     {
-      "title": "Free App Turns Your MacBook Into an Accordion",
-      "time": "hace 4 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/"
-    },
-    {
-      "title": "Confirman muerte de Diógenes Vinicius, portero del Santos tras accidente en Brasil",
-      "time": "hace 5 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXRfbndzZ043Mk9NbGhzbVdkMEszTTcyUDR4dlZxclVxeHZBMjN6Vk5xWUxOY2lxM2ZMc2VGSG4tWGlPTTZjT3ZOYk80THZieDlCQV9Na0N4Ni1QcUNwQXhkeVpVUmVhR09aZ2R1WlVtQUF5MVlNMmpnNDdMNGJjMGVkZl80Ulp5WnRxSEN5cmFLVEVFQ0ZuOXY3eUpLT2xCdlJGNVBtcEs4M3J0YWtJUDR3RGtPWWFMMEtJQW9La3ptMkNQSUtYelZQRGPSAeABQVVfeXFMT2VoZkhhRzQyV3ltSXVxdUlSZ0hrWUY5ZFJlWWdmZEJOQXV0NFkyZE1MVlBZZVVOV0dWeTl2ZzlPTTQ1VWVoM3M2WHhDSFNFTnlScDNVOHkydUxDbzdkUlk1R0VaVDR2QmNoYXpHLVRydXhzRkNJUThlVUdfUVNwc3pWR01Qb016Nk5PUVdrVHpJODlGaThrM3VYaHJxR1FaMmZ5Y1ZXN05NYnNkTTk5RDZ5NUNpRkpRdmJrYzVBWGxPOVBWM2ZnXzF3MF9Tam44cDRJcWZKbThjNHcyWEc1Wm4?oc=5"
-    },
-    {
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "time": "hace 7 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
-    },
-    {
       "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "time": "hace 9 h",
+      "time": "hace 14 h",
       "source": "Wired",
       "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/"
     },
     {
       "title": "Explosión de pirotecnia en avenida 608 ya suma 3 muertos; fallece otro hombre",
-      "time": "hace 17 h",
+      "time": "hace 23 h",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2026-12-30 20:33 UTC",
+  "updated": "2026-12-31 02:09 UTC",
   "failed": []
 }
