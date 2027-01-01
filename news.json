@@ -3,90 +3,90 @@
   "source": "varias fuentes",
   "news": [
     {
+      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "time": "hace 1 h",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "time": "hace 1 h",
+      "source": "Hacker News",
+      "link": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "time": "hace 3 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/doordash-promo-code/"
+    },
+    {
+      "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+      "time": "hace 4 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Informe desde Río de Janeiro: todo preparado para recibir el Año Nuevo en Copacabana",
+      "time": "hace 7 h",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/video/20270101-informe-desde-r%C3%ADo-de-janeiro-todo-preparado-para-recibir-el-a%C3%B1o-nuevo-en-copacabana"
+    },
+    {
+      "title": "Donal Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba en EE.UU.",
+      "time": "hace 7 h",
+      "source": "DW Español",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVVDNDBSNjMtSDFqdTdnRjdOcWYwWjJHZ3ZONkRTeWRyRXBhR1BPUFVKUGZmVDRGQ3NTV2ZkcHRSQjNkNGNXbUYzUjk3UXE4R2pEd0h0OTE4NDNVZXBHTFYwMV9fU3owdGlpWkVSVVN5U0I1S0tFSm0xR2dTUlpoRGVENEViMWZvaUdWa1c4dC1VUnZMSEdmbTh3V0U1b3lOaTJN0gGjAUFVX3lxTE4tMHBCM01NQXdEZEM0N3NPdU1YQ1pUd0Q4b0JTZDMwWDVYSkVManZPY0VyMmRuQ252TEc4T3NRUFNJX3ptSEI1SWMwMjVpVDhBdVJaUlBYWnNBeFdWWFMtNEM0QnowN0loNTJ3bTRUbXRtb3VPMy1CM0haVmJISC13c2N6MUNuYnJ5R243NURzOFplZms0WHBPTGVQQ0JXOFR4anc?oc=5"
+    },
+    {
       "title": "How to Turn Your 2026 Photos Into a Movie on iPhone",
-      "time": "hace 11 min",
+      "time": "hace 8 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/"
     },
     {
-      "title": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta",
-      "time": "hace 1 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta"
-    },
-    {
-      "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
-      "time": "hace 1 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "title": "Detienen a Cristian Zuriel , alias “Z”, presunto asesino de colaboradores de Brugada",
-      "time": "hace 2 h",
+      "time": "hace 10 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbzFqXzdwTnFRS2lwY0dDdG9KN2puUW9Bcl9WWVBNQ25XOWZlTnpvQ19ldlJudzY2NzVPSGM1TktuMDJFNWJXRVRvS1RuZjFuNWdwWHVXczZhcnFPV2JncU5uRUM2TVBhWXg3Zl9QWU93bkNjZEhlRFVuRm92T0Z0R0JoSTRjQlNaZkhRWjBSbzNOZ0hLaDhGd2pSX3dSR3R2bTRqbUhJUlJPeGdLbmEzVjA2b0FST0FSRklXSmtQVWtqalZNbUFGd1VUS1l2R2xkT0FURjgxb3VsM0tZS1pqZmVNbXloVWVLS2fSAf4BQVVfeXFMT0xOUUFZRkx1M2FyZTRPbzdZSXd6TW9aRHU1U1RfR1ctbnBOc1JtbzBlUnpvWG1CZ0xqUHpKcldSem5XUU41eG9lQkRzR0JhYkpOWjVtZjVUWGtieXZfSURFdTVGcU1wcy1xR3J0TFhfdW1MT19kR0FXNlFpNVpyQVlIcmFTd3Q1TWJQMmlRMUx2d1hiMzI2eFRxUEFLeWhEdXR4UU5nVlNMTnUwNV9FSi1QejlId1hucXNvVk5SLVFFSzdYb09YRkxVYk9VQi1zVE50a0dPSThrNHpmcUtqeTFoYmRXV0JWNkNBeHV5c2w1MzJPUXQ0TUhUcmV4bWc?oc=5"
     },
     {
       "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-      "time": "hace 3 h",
+      "time": "hace 11 h",
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "What made California storms bad enough to postpone the Rose Parade",
-      "time": "hace 5 h",
+      "time": "hace 13 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
     },
     {
-      "title": "What's on Your Apple Wish List for 2027?",
-      "time": "hace 6 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/guide/2027-apple-wishlist/"
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "time": "hace 6 h",
-      "source": "Hacker News",
-      "link": "https://river.ai/river-1-base"
-    },
-    {
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "time": "hace 12 h",
+      "time": "hace 20 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
     },
     {
       "title": "The best cars Ars Technica drove in 2026",
-      "time": "hace 13 h",
+      "time": "hace 21 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
     },
     {
-      "title": "6 App Settings I Changed for a Better New Year",
-      "time": "hace 13 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
-    },
-    {
       "title": "Trump signs legislation to ban Chinese cars from US market",
-      "time": "hace 17 h",
+      "time": "hace 1 d",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Hallan muerta a una fotoperiodista que estaba desaparecida en México",
-      "time": "hace 1 d",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHRZWENaQjB1Tk9MUlR0NnNBRWdaa2FsYWxNRXZYamJsMC1fX1g3cGcxVlUxTzJJWE1PcS10djZ4V2dlN2FmeWVNTXNLMkE0aHA0cVhmeTdMNXNWTFVTYk5GZE9nOF9UOVcxeHRaVVk4alZBR0xOZjB1Y0dIUENDU0JkQ3RWRnZBbnZ0cF9PLTRlZjVCUENJVV9UTdIBmwFBVV95cUxNRnlqTGpRSTgyN1RuSXVERjlycm9oV3BDUFZ5QUo1QkFVa3ZJLXRXVUFTQ2djbXFvaTdWMFROMmNnaGFIN3RxY2s4c1RGVXQtTlIwMFJFc3JpNDJlbWx0TnljcjY1LXM1cTQ1a1hYelJsamRPTmRXMUhUQW1MUTlKcXRkM09RelBMSmJER3hwenpMT3NTYnZBSXVwYw?oc=5"
-    },
-    {
       "title": "Explosión de pirotecnia en avenida 608 ya suma 3 muertos; fallece otro hombre",
-      "time": "hace 1 d",
+      "time": "hace 2 d",
       "source": "ADN40",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2027-01-01 01:12 UTC",
+  "updated": "2027-01-01 09:19 UTC",
   "failed": []
 }
