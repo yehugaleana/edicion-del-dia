@@ -3,76 +3,76 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "title": "TRELLIS.3",
+      "time": "hace 49 min",
+      "source": "Hacker News",
+      "link": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "time": "hace 55 min",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+    },
+    {
+      "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+      "time": "hace 56 min",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout/"
+    },
+    {
+      "title": "A un año de la intervención de Estados Unidos en Venezuela, ¿qué cambió para los venezolanos?",
+      "time": "hace 59 min",
+      "source": "France 24 Español",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-a-un-a%C3%B1o-de-la-intervenci%C3%B3n-de-estados-unidos-en-venezuela-qu%C3%A9-cambi%C3%B3-para-los-venezolanos"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "time": "hace 59 min",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "time": "hace 1 h",
+      "source": "Ars Technica",
+      "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+    },
+    {
+      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
       "time": "hace 1 h",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/"
+      "link": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/"
     },
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "time": "hace 1 h",
-      "source": "Hacker News",
-      "link": "https://github.com/openai/codex/issues/71902"
-    },
-    {
-      "title": "50% Off DoorDash Promo Code | January 2027",
-      "time": "hace 3 h",
-      "source": "Wired",
-      "link": "https://www.wired.com/story/doordash-promo-code/"
-    },
-    {
-      "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
-      "time": "hace 4 h",
+      "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
+      "time": "hace 5 h",
       "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Informe desde Río de Janeiro: todo preparado para recibir el Año Nuevo en Copacabana",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "time": "hace 5 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/review/hyte-y50/"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "time": "hace 7 h",
-      "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20270101-informe-desde-r%C3%ADo-de-janeiro-todo-preparado-para-recibir-el-a%C3%B1o-nuevo-en-copacabana"
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Donal Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba en EE.UU.",
-      "time": "hace 7 h",
+      "time": "hace 16 h",
       "source": "DW Español",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVVDNDBSNjMtSDFqdTdnRjdOcWYwWjJHZ3ZONkRTeWRyRXBhR1BPUFVKUGZmVDRGQ3NTV2ZkcHRSQjNkNGNXbUYzUjk3UXE4R2pEd0h0OTE4NDNVZXBHTFYwMV9fU3owdGlpWkVSVVN5U0I1S0tFSm0xR2dTUlpoRGVENEViMWZvaUdWa1c4dC1VUnZMSEdmbTh3V0U1b3lOaTJN0gGjAUFVX3lxTE4tMHBCM01NQXdEZEM0N3NPdU1YQ1pUd0Q4b0JTZDMwWDVYSkVManZPY0VyMmRuQ252TEc4T3NRUFNJX3ptSEI1SWMwMjVpVDhBdVJaUlBYWnNBeFdWWFMtNEM0QnowN0loNTJ3bTRUbXRtb3VPMy1CM0haVmJISC13c2N6MUNuYnJ5R243NURzOFplZms0WHBPTGVQQ0JXOFR4anc?oc=5"
     },
     {
-      "title": "How to Turn Your 2026 Photos Into a Movie on iPhone",
-      "time": "hace 8 h",
-      "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/"
-    },
-    {
       "title": "Detienen a Cristian Zuriel , alias “Z”, presunto asesino de colaboradores de Brugada",
-      "time": "hace 10 h",
+      "time": "hace 18 h",
       "source": "El Universal",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbzFqXzdwTnFRS2lwY0dDdG9KN2puUW9Bcl9WWVBNQ25XOWZlTnpvQ19ldlJudzY2NzVPSGM1TktuMDJFNWJXRVRvS1RuZjFuNWdwWHVXczZhcnFPV2JncU5uRUM2TVBhWXg3Zl9QWU93bkNjZEhlRFVuRm92T0Z0R0JoSTRjQlNaZkhRWjBSbzNOZ0hLaDhGd2pSX3dSR3R2bTRqbUhJUlJPeGdLbmEzVjA2b0FST0FSRklXSmtQVWtqalZNbUFGd1VUS1l2R2xkT0FURjgxb3VsM0tZS1pqZmVNbXloVWVLS2fSAf4BQVVfeXFMT0xOUUFZRkx1M2FyZTRPbzdZSXd6TW9aRHU1U1RfR1ctbnBOc1JtbzBlUnpvWG1CZ0xqUHpKcldSem5XUU41eG9lQkRzR0JhYkpOWjVtZjVUWGtieXZfSURFdTVGcU1wcy1xR3J0TFhfdW1MT19kR0FXNlFpNVpyQVlIcmFTd3Q1TWJQMmlRMUx2d1hiMzI2eFRxUEFLeWhEdXR4UU5nVlNMTnUwNV9FSi1QejlId1hucXNvVk5SLVFFSzdYb09YRkxVYk9VQi1zVE50a0dPSThrNHpmcUtqeTFoYmRXV0JWNkNBeHV5c2w1MzJPUXQ0TUhUcmV4bWc?oc=5"
-    },
-    {
-      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-      "time": "hace 11 h",
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "time": "hace 13 h",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
-    },
-    {
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "time": "hace 20 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
-    },
-    {
-      "title": "The best cars Ars Technica drove in 2026",
-      "time": "hace 21 h",
-      "source": "Ars Technica",
-      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -87,6 +87,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2027-01-01 09:19 UTC",
+  "updated": "2027-01-01 17:56 UTC",
   "failed": []
 }
