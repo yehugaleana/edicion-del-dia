@@ -3,90 +3,103 @@
   "source": "varias fuentes",
   "news": [
     {
-      "title": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión",
-      "time": "hace 10 min",
+      "title": "Un monstruo de casi 10 toneladas: ¿cuáles son las capacidades de la bomba MOAB usada por EE. UU. en Irán?",
+      "time": "hace 4 min",
       "source": "France 24 Español",
-      "link": "https://www.france24.com/es/video/20270101-colombia-inicia-2027-entre-bombardeos-y-atentados-la-seguridad-bajo-presi%C3%B3n"
+      "link": "https://www.france24.com/es/medio-oriente/20270102-un-monstruo-de-casi-10-toneladas-cu%C3%A1les-son-las-capacidades-de-la-bomba-moab-usada-por-ee-uu-en-ir%C3%A1n"
     },
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "time": "hace 13 min",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "time": "hace 1 h",
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "time": "hace 1 h",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "time": "hace 2 h",
+      "source": "Hacker News",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
+      "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
+      "time": "hace 5 h",
+      "source": "BBC Mundo",
+      "link": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "time": "hace 1 h",
+      "time": "hace 6 h",
       "source": "The Verge",
       "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     },
     {
       "title": "Three Apple Stores Temporarily Closing Later This Month",
-      "time": "hace 1 h",
+      "time": "hace 7 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/"
     },
     {
-      "title": "Cuba reconoce que el edificio bombardeado por EE. UU. fabricaba drones defensivos",
-      "time": "hace 2 h",
-      "source": "DW Español",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanJkejBoamRnQjhSZlRLby1UNDlidnBsWnh6ME5waFIzQXNXVGFaazRiTjVSQ3VrUVJOdW1xLVZYRlZvQkxGck1IUUFzUHFYOWFsWGhicXhVMl9rVnlZS3FabTVoa19PVG4yT0xzS1VDOXMzU2tDUk5nX2JRSW1Ha19ENkQyOUM0dXBaUlJBNURuR3pUb1AwTU9XcFDSAZwBQVVfeXFMUHpzUFdkR0I4VnVaNGhBU0I3dGxhWjlHRjZGNjFqMkc0M21ucXFvSTdib29WODU0a1VSWDlpZjgwaWlabFB1TllDcnk2OHN3bjZYOXVJN3dmclVyWnZYU1p3eWZXOERvQnZhWTU1ejhQbmduaUFsQ1lxUWU5dzJEcUtYVDdRQURiZGJmdUlZTGtXLTA1RWp0ZEdrRlJt?oc=5"
-    },
-    {
       "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
-      "time": "hace 3 h",
+      "time": "hace 8 h",
       "source": "MacRumors",
       "link": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/"
     },
     {
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "time": "hace 4 h",
+      "time": "hace 9 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
     },
     {
-      "title": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
-      "time": "hace 4 h",
-      "source": "BBC Mundo",
-      "link": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Inicia Servicio Universal de Salud en 24 entidades este 1 de enero",
-      "time": "hace 5 h",
-      "source": "El Universal",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcURtQWwzTXdZYU9hbFRjQ0E1aTRHdkt0NmwyWC1IdktRQnZqb0h2ZXVqY1Z1TnNDbmRIWTZQS2FENkRMZVllUUhqOW1tS0xMZU90TjJVWDA0ZlE3c1I5enZ4MDBETVBCQy1uaFBfUVRramZmY3RqeTVfa0FjZnExazB1X1dhdjZqTW1KVGNCbjdyd2JXX1RkM2tJTm1hT1FTYzU5WlR1RE4zLUREVFgwekFGZU1fa3R1Yjg4OHpPSWkxWnNaNXNoWF9ZWHRGM2VsS3ExVjk5SXVnV3ZTM1ZGbWluRdIB9wFBVV95cUxQTjRaS29fVmR4Y2tOQVBONDU4ajJHWmw3WndlM19ZTE1oOGRGTjNJbi02LW93Z0NGdUFtQTZoYlIxR1JnQk9ET2lmUGhsV2V4eUhFUFFBNlQ2MjZMVlFCYWJpQWVWVFNPTlBaMmllbnRtUmtDWkljVFo3S2JVRGV1amwwQXotMlg4VWluVGVRcURsNm5MXzJleUNiRjRZQmNaRDN6YllEQU5rbl9TXzRMZ1RXR2F6aEZuenp3OGJUQWR6d3Y5Qnk2d3ptRUVqbXdTdXE3OEF1MXVWcVg3SkJsNmFOU2hzdkpjMlFDT3QwYWtwdnNzdEZn?oc=5"
-    },
-    {
-      "title": "TRELLIS.3",
-      "time": "hace 6 h",
-      "source": "Hacker News",
-      "link": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
       "title": "Bacterial debris can reset cells' internal clocks",
-      "time": "hace 6 h",
+      "time": "hace 11 h",
       "source": "Ars Technica",
       "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
     },
     {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "time": "hace 14 h",
+      "source": "Hacker News",
+      "link": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
       "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "time": "hace 11 h",
+      "time": "hace 16 h",
       "source": "Wired",
       "link": "https://www.wired.com/review/hyte-y50/"
+    },
+    {
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "time": "hace 17 h",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/best-humidifiers/"
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "time": "hace 1 d",
       "source": "BBC Tech",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Explosión de pirotecnia en avenida 608 ya suma 3 muertos; fallece otro hombre",
-      "time": "hace 2 d",
-      "source": "ADN40",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONWFoVkdpVjg3Wl9oeDFrcUc4T0dSeXRUS2lMTmJETDFjY05DTEhHZUcwNWdZRU1ZOTRnNWEwQ3pLcjdzZVE0RnlZUW9CVldtOVphYTlwNDBRNS0wWWNnWkRaYVZiUjJnS3JTcjZWMUJQekVJa0JvNVgwUzB4eE9QZkNoMkhfQ3l5YXBYT1ZiUWVQS3otTFcwMzdndURoQjZjWFJzT09GdEk1VkJmTFJOSnpjbDRsSUE?oc=5"
     }
   ],
-  "updated": "2027-01-01 23:19 UTC",
-  "failed": []
+  "updated": "2027-01-02 04:54 UTC",
+  "failed": [
+    {
+      "source": "DW Español",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "El Universal",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "ADN40",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ]
 }
